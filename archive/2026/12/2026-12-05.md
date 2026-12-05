@@ -1,6 +1,6 @@
 Saturday, December 5, 2026
 
-# Open Source Daily Digest
+# Open Source Daily
 
 ### Applications & Productivity
 

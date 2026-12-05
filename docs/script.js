@@ -16,7 +16,7 @@ async function loadDigest() {
 
         path = `${base}/archive/${year}/${month}/${date}.md`;
 
-        document.title = `Open Source Daily Digest — ${date}`;
+        document.title = `Open Source Daily — ${date}`;
     }
 
     try {
