@@ -26,6 +26,10 @@ h1, h2 {
     font-family: 'Merriweather', serif;
 }
 
+hr {
+    margin-top: 40px;
+}
+
 a {
     color: #0969da;
     text-decoration: none;
