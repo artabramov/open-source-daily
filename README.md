@@ -14,3 +14,7 @@ This platform visualises data on girls’ and women’s education initiatives in
 
 **[eldrexdelosreyesbula/LanQ-Studio](https://github.com/eldrexdelosreyesbula/LanQ-Studio)** `MIT`  
 LanQ is an offline-first QR code generator that runs entirely in the browser without cloud services. It supports multiple QR types, customizable designs, and high-resolution SVG exports. All processing is done locally, ensuring privacy, zero tracking, no subscriptions, and unrestricted access to all features for personal and professional use.
+
+---
+
+Digest archive: [Previous editions](https://github.com/artabramov/open-source-daily/tree/master/archive)
