@@ -1,10 +1,6 @@
-Saturday, December 5, 2026
-
 # Open Source Daily
 
-Five open-source projects. Every day.
-
----
+Saturday, December 5, 2026
 
 ## Applications & Productivity
 

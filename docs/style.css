@@ -33,11 +33,6 @@ hr {
     margin-bottom: 24px;
 }
 
-hr:first-of-type {
-    margin-top: 40px;
-    margin-bottom: 40px;
-}
-
 a {
     color: #0969da;
     text-decoration: none;
