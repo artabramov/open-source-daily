@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&display=swap');
+
 body {
     max-width: 800px;
     margin: 60px auto;
@@ -11,11 +13,20 @@ body {
 
 h1 {
     font-size: 32px;
+    font-weight: 800;
     line-height: 1.2;
 }
 
 h2, h3 {
     margin-top: 32px;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h2 {
+    font-weight: 700;
 }
 
 a {
