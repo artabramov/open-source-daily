@@ -17,4 +17,4 @@ LanQ is an offline-first QR code generator that runs entirely in the browser wit
 
 ---
 
-Digest archive: [Previous editions](https://github.com/artabramov/open-source-daily/tree/master/archive)
+[Browse previous editions](https://github.com/artabramov/open-source-daily/tree/master/archive)
