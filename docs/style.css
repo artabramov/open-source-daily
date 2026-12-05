@@ -16,7 +16,7 @@ h1 {
     font-weight: 800;
     line-height: 1.2;
     margin-top: 20px;
-    margin-bottom: 12px;
+    margin-bottom: 20px;
 }
 
 h2 {
@@ -29,12 +29,13 @@ h1, h2 {
 }
 
 hr {
-    margin-top: 40px;
+    margin-top: 60px;
     margin-bottom: 24px;
 }
 
 hr:first-of-type {
     margin-top: 20px;
+    margin-bottom: 40px;
 }
 
 a {
