@@ -2,6 +2,8 @@ Saturday, December 5, 2026
 
 # Open Source Daily
 
+---
+
 ## Applications & Productivity
 
 **[kmtusher97/Knowledge-Based-QA-System-with-Python-and-Prolog](https://github.com/kmtusher97/Knowledge-Based-QA-System-with-Python-and-Prolog)** `MIT`  
