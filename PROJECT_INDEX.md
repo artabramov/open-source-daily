@@ -2,6 +2,10 @@
 
 A categorized index of all open-source projects featured in Open Source Daily. Each entry includes a brief description, the project’s license, and a link to the original daily edition.
 
+## AI & Machine Learning
+
+- **[ikhsan3adi/gemini-web2api](https://github.com/ikhsan3adi/gemini-web2api)** `MIT` — A lightweight proxy exposing Google Gemini's web interface through OpenAI-compatible and Anthropic-compatible APIs. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
+
 ## Applications & Productivity
 
 - **[earino/resumasher](https://github.com/earino/resumasher)** `MIT` — AI-powered assistant for tailoring resumes, writing cover letters, and preparing for interviews. ([2026-12-06](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-06.md))
@@ -10,6 +14,14 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[game-ale/smart_Farmer](https://github.com/game-ale/smart_Farmer)** `Apache-2.0` — An offline-first mobile application for measuring farmland using GPS and interactive maps. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
 - **[gr8monk3ys/blog-AI](https://github.com/gr8monk3ys/blog-AI)** `AGPL-3.0` — An AI-powered writing platform for generating long-form content in a personalized brand voice. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
 - **[hugodeaguiar/zeca](https://github.com/hugodeaguiar/zeca)** `GPL-3.0` — A self-hosted web application for managing investment portfolios and financial assets. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
+
+## Media & Entertainment
+
+- **[amirrezam75/skullking](https://github.com/amirrezam75/skullking)** `MIT` — An online multiplayer adaptation of the pirate-themed Skull King card game. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
+
+## Networking & Communication
+
+- **[manjurulhoque/django-social-network](https://github.com/manjurulhoque/django-social-network)** `MIT` — An open-source social networking platform with real-time messaging and interactive news feeds. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 
 ## Security & Privacy
 
@@ -20,3 +32,5 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[murapadev/HAMC](https://github.com/murapadev/HAMC)** `MIT` — A hierarchical procedural content generation toolkit for creating multi-level maps and terrain. ([2026-12-06](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-06.md))
 - **[criszst/taskio](https://github.com/criszst/taskio)** `MIT` — A VS Code extension that transforms source code comments into an organized task board. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
 - **[mitesh411/K6-Demo](https://github.com/mitesh411/K6-Demo)** `MIT` — A containerized performance testing framework for backend APIs and web applications. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
+- **[anacierdem/libdragon-docker](https://github.com/anacierdem/libdragon-docker)** `MIT` — A containerized development toolkit for creating Nintendo 64 homebrew applications with libdragon. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
+- **[rwillians/bookk](https://github.com/rwillians/bookk)** `MIT` — An Elixir library for implementing double-entry bookkeeping and managing accounting ledgers. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))

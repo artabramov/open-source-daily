@@ -1,26 +1,31 @@
 # Open Source Daily
 
-Monday, December 7, 2026
+Tuesday, December 8, 2026
+
+## AI & Machine Learning
+
+**[ikhsan3adi/gemini-web2api](https://github.com/ikhsan3adi/gemini-web2api)** `MIT`  
+Gemini-web2api is a cross-platform proxy written in Go that enables applications to interact with Google Gemini through its web interface using familiar API formats. It supports multimodal requests, function calling, streaming responses, automatic model discovery, and persistent conversation sessions with context compression. Compatible with clients such as Claude Code, Codex CLI, and Gemini CLI, the proxy is distributed as a standalone executable and a Docker container.
+
+## Networking & Communication
+
+**[manjurulhoque/django-social-network](https://github.com/manjurulhoque/django-social-network)** `MIT`  
+Django Social Network is a Python-based web application for building independent online communities. It provides user registration, personal profiles, friendship management, news feeds, publications, comments, and interactive notifications. Real-time communication is implemented using Django Channels and WebSockets, enabling live conversations between users. The application uses SQLite by default, supports alternative database configurations, and organizes its functionality into separate Django modules.
 
 ## Software Development
 
-**[mitesh411/K6-Demo](https://github.com/mitesh411/K6-Demo)** `MIT`  
-K6-Demo provides an integrated environment for application performance testing using k6, Grafana, InfluxDB, and sitespeed.io. It supports multiple workload profiles, configurable performance thresholds, browser performance measurements, and detailed tracing of failed requests. Developers can compare historical test results through Grafana dashboards and automate performance checks using GitHub Actions or Jenkins. The framework also includes an AI-assisted workflow for creating new test scenarios from natural language descriptions.
+**[rwillians/bookk](https://github.com/rwillians/bookk)** `MIT`  
+Bookk provides Elixir developers with reusable components for implementing double-entry accounting systems. Its domain-specific language allows journal entries to be expressed using terminology familiar to accounting professionals, making financial logic easier to implement and review. The library supports charts of accounts, debit and credit operations, transactions spanning multiple ledgers, and in-memory accounting state. Persistent storage is deliberately left to the integrating application, allowing developers to choose their own database architecture.
 
-**[criszst/taskio](https://github.com/criszst/taskio)** `MIT`  
-Taskio helps developers manage technical debt by automatically identifying actionable comments throughout their codebase and presenting them in a dedicated Visual Studio Code panel. Developers can define custom keywords and priority markers, search across the workspace, and organize tasks according to their location or importance. The extension also supports exporting task data in several formats and transferring individual tasks to Trello for external project management.
+**[anacierdem/libdragon-docker](https://github.com/anacierdem/libdragon-docker)** `MIT`  
+Libdragon-docker simplifies Nintendo 64 homebrew development by providing isolated, project-specific build environments through Docker. Its command-line interface automates project initialization, toolchain installation, library updates, and ROM compilation without requiring system-wide dependencies. Developers can work with different libdragon branches, customize library implementations, and integrate build commands into existing workflows. The tool is available as an npm package and standalone executables for Windows, macOS, and Linux.
 
-## Applications & Productivity
+## Media & Entertainment
 
-**[game-ale/smart_Farmer](https://github.com/game-ale/smart_Farmer)** `Apache-2.0`  
-Smart GPS Fields is a Flutter-based mobile application designed to help Ethiopian smallholder farmers measure agricultural land without specialized surveying equipment or internet connectivity. Users can record field boundaries by walking around them or manually selecting points on a map. The application includes GPS accuracy monitoring, offline map caching, local measurement history, and support for traditional Ethiopian land measurement units. Its interface is available in English, Amharic, and Afaan Oromoo.
-
-**[hugodeaguiar/zeca](https://github.com/hugodeaguiar/zeca)** `GPL-3.0`  
-Zeca is a lightweight web application for organizing personal investments and tracking financial assets across multiple portfolios. Users can manage separate financial goals, monitor investment values and returns, and visualize asset allocation through interactive charts. The application supports collaborative portfolio management with family members or financial advisors through controlled sharing permissions. Built with vanilla JavaScript, Node.js, Express, and SQLite, Zeca can be deployed locally or using Docker.
-
-**[gr8monk3ys/blog-AI](https://github.com/gr8monk3ys/blog-AI)** `AGPL-3.0`  
-Blog AI is a writing platform that combines language models with a structured editorial workflow to produce articles and books consistent with a defined brand voice. Its generation pipeline includes web research, outline creation, section-by-section drafting, and proofreading, with optional fact-checking and search engine optimization. Built with Next.js and FastAPI, the platform supports OpenAI, Anthropic, and Google Gemini and includes a browser extension.
+**[amirrezam75/skullking](https://github.com/amirrezam75/skullking)** `MIT`  
+Skullking is an unofficial digital adaptation of the Skull King trick-taking card game, in which players compete by predicting the number of tricks they will win each roundA. The implementation includes standard and special cards, expansion cards, bidding mechanics, and automated scoring. Its Go-based backend uses WebSockets for real-time multiplayer interactions and supports self-hosted deployment through Docker Compose with Nginx as a reverse proxy.
 
 ---
 
-[Browse previous editions](https://github.com/artabramov/open-source-daily/tree/master/archive)
+[Recommend a project](https://github.com/artabramov/open-source-daily/issues/new)  
+[Browse project index](https://github.com/artabramov/open-source-daily/blob/master/PROJECT_INDEX.md)
