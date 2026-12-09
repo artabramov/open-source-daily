@@ -1,29 +1,27 @@
 # Open Source Daily
 
-Tuesday, December 8, 2026
-
-## AI & Machine Learning
-
-**[ikhsan3adi/gemini-web2api](https://github.com/ikhsan3adi/gemini-web2api)** `MIT`  
-Gemini-web2api is a cross-platform proxy written in Go that enables applications to interact with Google Gemini through its web interface using familiar API formats. It supports multimodal requests, function calling, streaming responses, automatic model discovery, and persistent conversation sessions with context compression. Compatible with clients such as Claude Code, Codex CLI, and Gemini CLI, the proxy is distributed as a standalone executable and a Docker container.
-
-## Networking & Communication
-
-**[manjurulhoque/django-social-network](https://github.com/manjurulhoque/django-social-network)** `MIT`  
-Django Social Network is a Python-based web application for building independent online communities. It provides user registration, personal profiles, friendship management, news feeds, publications, comments, and interactive notifications. Real-time communication is implemented using Django Channels and WebSockets, enabling live conversations between users. The application uses SQLite by default, supports alternative database configurations, and organizes its functionality into separate Django modules.
+Wednesday, December 9, 2026
 
 ## Software Development
 
-**[rwillians/bookk](https://github.com/rwillians/bookk)** `MIT`  
-Bookk provides Elixir developers with reusable components for implementing double-entry accounting systems. Its domain-specific language allows journal entries to be expressed using terminology familiar to accounting professionals, making financial logic easier to implement and review. The library supports charts of accounts, debit and credit operations, transactions spanning multiple ledgers, and in-memory accounting state. Persistent storage is deliberately left to the integrating application, allowing developers to choose their own database architecture.
+**[aceiny/nestjs-nominatim](https://github.com/aceiny/nestjs-nominatim)** `MIT`  
+NestJS Nominatim integrates OpenStreetMap geocoding services into NestJS applications through a type-safe interface. The library supports address searches, reverse geocoding, geographic object lookups, and structured address formatting. Developers can configure request parameters, preferred languages, and caching mechanisms, including Redis integration. Built-in health monitoring and dependency injection support integration with both public and self-hosted Nominatim instances.
 
-**[anacierdem/libdragon-docker](https://github.com/anacierdem/libdragon-docker)** `MIT`  
-Libdragon-docker simplifies Nintendo 64 homebrew development by providing isolated, project-specific build environments through Docker. Its command-line interface automates project initialization, toolchain installation, library updates, and ROM compilation without requiring system-wide dependencies. Developers can work with different libdragon branches, customize library implementations, and integrate build commands into existing workflows. The tool is available as an npm package and standalone executables for Windows, macOS, and Linux.
+**[jmrozanec/cron-utils](https://github.com/jmrozanec/cron-utils)** `Apache-2.0`  
+Cron-utils simplifies working with scheduled tasks across different Java scheduling environments. The library supports Unix cron, Quartz, Cron4j, Spring, and custom cron definitions, enabling developers to migrate expressions between incompatible scheduling formats. It provides localized descriptions of schedules, expression equivalence checks, execution frequency comparisons, and calculations of previous and upcoming execution times. These capabilities make it useful for building scheduling systems, configuration interfaces, and task management applications.
 
-## Media & Entertainment
+## Data & Storage
 
-**[amirrezam75/skullking](https://github.com/amirrezam75/skullking)** `MIT`  
-Skullking is an unofficial digital adaptation of the Skull King trick-taking card game, in which players compete by predicting the number of tricks they will win each roundA. The implementation includes standard and special cards, expansion cards, bidding mechanics, and automated scoring. Its Go-based backend uses WebSockets for real-time multiplayer interactions and supports self-hosted deployment through Docker Compose with Nginx as a reverse proxy.
+**[onyx-og/docstack](https://github.com/onyx-og/docstack)** `CC-BY-SA-4.0`  
+DocStack provides an integrated set of tools for developing applications that interact with NoSQL document databases. Built around PouchDB, the framework combines a database server, a browser-compatible client library, reusable React components, and a standalone graphical management interface. Developers can integrate database operations into their applications, build interactive data management interfaces, and explore documents, execute queries, and manage database schemas through a visual workbench.
+
+## Applications & Productivity
+
+**[mavrikant/OptimalTaskPlanner](https://github.com/mavrikant/OptimalTaskPlanner)** `MIT`  
+Optimal Task Planner helps organizations schedule personnel, equipment, and tasks using constraint-based mathematical optimization. It accounts for resource availability, working calendars, task dependencies, deadlines, and priorities while minimizing overall completion time. The browser-based interface provides interactive Gantt charts, resource utilization reports, bottleneck analysis, and shareable schedules. The application runs locally, supports multiple projects, and stores project data in JSON files without requiring a database.
+
+**[konh/SmartReader](https://github.com/konh/SmartReader)** `MIT`  
+SmartReader collects articles from RSS feeds and Telegram channels, ranking content according to individual user interests. Its configurable processing pipeline combines keyword filtering, language model evaluation, related article clustering, and automated summarization. Users can interact with the application through a terminal interface or Telegram bot, providing feedback that refines subsequent recommendations. Preferences and processing state are stored locally in SQLite.
 
 ---
 

@@ -14,6 +14,12 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[game-ale/smart_Farmer](https://github.com/game-ale/smart_Farmer)** `Apache-2.0` — An offline-first mobile application for measuring farmland using GPS and interactive maps. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
 - **[gr8monk3ys/blog-AI](https://github.com/gr8monk3ys/blog-AI)** `AGPL-3.0` — An AI-powered writing platform for generating long-form content in a personalized brand voice. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
 - **[hugodeaguiar/zeca](https://github.com/hugodeaguiar/zeca)** `GPL-3.0` — A self-hosted web application for managing investment portfolios and financial assets. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
+- **[konh/SmartReader](https://github.com/konh/SmartReader)** `MIT` — A personalized news aggregator with AI-powered summarization and adaptive content ranking. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
+- **[mavrikant/OptimalTaskPlanner](https://github.com/mavrikant/OptimalTaskPlanner)** `MIT` — Optimal task and resource scheduling application powered by Google OR-Tools CP-SAT. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
+
+## Data & Storage
+
+- **[onyx-og/docstack](https://github.com/onyx-og/docstack)** `CC-BY-SA-4.0` — A modular framework for managing NoSQL document databases built around PouchDB. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 
 ## Media & Entertainment
 
@@ -34,3 +40,5 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[mitesh411/K6-Demo](https://github.com/mitesh411/K6-Demo)** `MIT` — A containerized performance testing framework for backend APIs and web applications. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
 - **[anacierdem/libdragon-docker](https://github.com/anacierdem/libdragon-docker)** `MIT` — A containerized development toolkit for creating Nintendo 64 homebrew applications with libdragon. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[rwillians/bookk](https://github.com/rwillians/bookk)** `MIT` — An Elixir library for implementing double-entry bookkeeping and managing accounting ledgers. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
+- **[aceiny/nestjs-nominatim](https://github.com/aceiny/nestjs-nominatim)** `MIT` — A NestJS library for integrating Nominatim geocoding services with configurable caching. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
+- **[jmrozanec/cron-utils](https://github.com/jmrozanec/cron-utils)** `Apache-2.0` — A Java library for parsing, validating, converting, and describing cron expressions. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
