@@ -1,27 +1,31 @@
 # Open Source Daily
 
-Wednesday, December 9, 2026
+Thursday, December 10, 2026
 
 ## Software Development
 
-**[aceiny/nestjs-nominatim](https://github.com/aceiny/nestjs-nominatim)** `MIT`  
-NestJS Nominatim integrates OpenStreetMap geocoding services into NestJS applications through a type-safe interface. The library supports address searches, reverse geocoding, geographic object lookups, and structured address formatting. Developers can configure request parameters, preferred languages, and caching mechanisms, including Redis integration. Built-in health monitoring and dependency injection support integration with both public and self-hosted Nominatim instances.
+**[mrhx01/gix01](https://github.com/mrhx01/gix01)** `MIT`  
+Gix01 provides a unified interface for discovering GitHub repositories, developers, issues, and source code. It combines configurable search filters with native GitHub search syntax, repository popularity tracking, and developer activity analytics. Users can examine contribution patterns, browse paginated results, and export search data in JSON format. The application runs entirely in the browser without requiring backend infrastructure.
 
-**[jmrozanec/cron-utils](https://github.com/jmrozanec/cron-utils)** `Apache-2.0`  
-Cron-utils simplifies working with scheduled tasks across different Java scheduling environments. The library supports Unix cron, Quartz, Cron4j, Spring, and custom cron definitions, enabling developers to migrate expressions between incompatible scheduling formats. It provides localized descriptions of schedules, expression equivalence checks, execution frequency comparisons, and calculations of previous and upcoming execution times. These capabilities make it useful for building scheduling systems, configuration interfaces, and task management applications.
+## Infrastructure & DevOps
+
+**[meoyawn/spaniel](https://github.com/meoyawn/spaniel)** `MIT`  
+Spaniel collects distributed application traces through OpenTelemetry and stores them in SQLite, making recorded spans immediately accessible without a separate indexing pipeline. Its event-driven query mechanism waits for specified spans to arrive and validates trace relationships before returning results. The backend detects malformed identifiers, conflicting spans, missing parent references, and circular dependencies, supporting application debugging and automated integration testing.
 
 ## Data & Storage
 
-**[onyx-og/docstack](https://github.com/onyx-og/docstack)** `CC-BY-SA-4.0`  
-DocStack provides an integrated set of tools for developing applications that interact with NoSQL document databases. Built around PouchDB, the framework combines a database server, a browser-compatible client library, reusable React components, and a standalone graphical management interface. Developers can integrate database operations into their applications, build interactive data management interfaces, and explore documents, execute queries, and manage database schemas through a visual workbench.
+**[luisfer/rosemary-js](https://github.com/luisfer/rosemary-js)** `MIT`  
+Rosemary.js provides a graph-based knowledge store for organizing information through interconnected nodes, tags, and typed relationships. The library supports fuzzy search, graph traversal, relationship inference, concept resolution, and data visualization. Information is persisted in a local JSON file and accessible through a JavaScript API, command-line interface, and HTTP endpoints. An optional LLM integration layer enables structured knowledge retrieval and context preparation for AI agents.
+
+## Media & Entertainment
+
+**[revolover00/Listen2song](https://github.com/revolover00/Listen2song)** `MIT`  
+Listen2song combines browser-based music playback with automatic lyrics retrieval from Genius and synchronized karaoke-style captions. Users can import MP3 files and ZIP archives containing music alongside timestamped LRC files. The player highlights lyrics during playback, prioritizes locally supplied subtitles, and caches retrieved lyrics to reduce network requests. Standard playback controls include volume adjustment, seeking, shuffle, and repeat modes.
 
 ## Applications & Productivity
 
-**[mavrikant/OptimalTaskPlanner](https://github.com/mavrikant/OptimalTaskPlanner)** `MIT`  
-Optimal Task Planner helps organizations schedule personnel, equipment, and tasks using constraint-based mathematical optimization. It accounts for resource availability, working calendars, task dependencies, deadlines, and priorities while minimizing overall completion time. The browser-based interface provides interactive Gantt charts, resource utilization reports, bottleneck analysis, and shareable schedules. The application runs locally, supports multiple projects, and stores project data in JSON files without requiring a database.
-
-**[konh/SmartReader](https://github.com/konh/SmartReader)** `MIT`  
-SmartReader collects articles from RSS feeds and Telegram channels, ranking content according to individual user interests. Its configurable processing pipeline combines keyword filtering, language model evaluation, related article clustering, and automated summarization. Users can interact with the application through a terminal interface or Telegram bot, providing feedback that refines subsequent recommendations. Preferences and processing state are stored locally in SQLite.
+**[alroniks/yazio-dashboard](https://github.com/alroniks/yazio-dashboard)** `MIT`  
+Yazio Dashboard provides a browser-based interface for exploring personal nutrition tracking data collected through Yazio. The application presents dietary information through responsive, interactive charts, helping users examine their eating patterns and daily nutritional records. Built with React and Next.js, it supports local deployment, light and dark interface themes, and printable reports for personal reference or sharing with nutrition specialists.
 
 ---
 

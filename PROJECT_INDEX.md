@@ -16,14 +16,21 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[hugodeaguiar/zeca](https://github.com/hugodeaguiar/zeca)** `GPL-3.0` — A self-hosted web application for managing investment portfolios and financial assets. ([2026-12-07](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-07.md))
 - **[konh/SmartReader](https://github.com/konh/SmartReader)** `MIT` — A personalized news aggregator with AI-powered summarization and adaptive content ranking. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[mavrikant/OptimalTaskPlanner](https://github.com/mavrikant/OptimalTaskPlanner)** `MIT` — Optimal task and resource scheduling application powered by Google OR-Tools CP-SAT. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
+- **[alroniks/yazio-dashboard](https://github.com/alroniks/yazio-dashboard)** `MIT` — A self-hosted dashboard for visualizing and analyzing nutrition data from Yazio. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 
 ## Data & Storage
 
 - **[onyx-og/docstack](https://github.com/onyx-og/docstack)** `CC-BY-SA-4.0` — A modular framework for managing NoSQL document databases built around PouchDB. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
+- **[luisfer/rosemary-js](https://github.com/luisfer/rosemary-js)** `MIT` — A lightweight JavaScript knowledge graph library with search, visualization, and AI agent integration. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
+
+## Infrastructure & DevOps
+
+- **[meoyawn/spaniel](https://github.com/meoyawn/spaniel)** `MIT` — A lightweight OpenTelemetry tracing backend for rapid debugging and deterministic end-to-end testing. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 
 ## Media & Entertainment
 
 - **[amirrezam75/skullking](https://github.com/amirrezam75/skullking)** `MIT` — An online multiplayer adaptation of the pirate-themed Skull King card game. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
+- **[revolover00/Listen2song](https://github.com/revolover00/Listen2song)** `MIT` — A web-based music player with automatic lyrics retrieval and synchronized karaoke captions. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 
 ## Networking & Communication
 
@@ -42,3 +49,4 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[rwillians/bookk](https://github.com/rwillians/bookk)** `MIT` — An Elixir library for implementing double-entry bookkeeping and managing accounting ledgers. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[aceiny/nestjs-nominatim](https://github.com/aceiny/nestjs-nominatim)** `MIT` — A NestJS library for integrating Nominatim geocoding services with configurable caching. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[jmrozanec/cron-utils](https://github.com/jmrozanec/cron-utils)** `Apache-2.0` — A Java library for parsing, validating, converting, and describing cron expressions. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
+- **[mrhx01/gix01](https://github.com/mrhx01/gix01)** `MIT` — A browser-based GitHub search and analytics tool with advanced filtering and data export. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
