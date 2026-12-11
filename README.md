@@ -1,31 +1,27 @@
 # Open Source Daily
 
-Thursday, December 10, 2026
+Friday, December 11, 2026
+
+## Networking & Communication
+
+**[vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM)** `LGPL-3.0`  
+TinyGSM simplifies internet connectivity for microcontrollers and embedded devices by providing a unified interface for communication modules from different manufacturers. The library supports GSM, GPRS, LTE, LTE-M, NB-IoT, and selected Wi-Fi modules, abstracting device-specific AT commands behind the standard Arduino networking interface. It enables TCP and, on compatible hardware, encrypted connections, allowing developers to integrate existing HTTP and MQTT libraries into connected embedded applications.
 
 ## Software Development
 
-**[mrhx01/gix01](https://github.com/mrhx01/gix01)** `MIT`  
-Gix01 provides a unified interface for discovering GitHub repositories, developers, issues, and source code. It combines configurable search filters with native GitHub search syntax, repository popularity tracking, and developer activity analytics. Users can examine contribution patterns, browse paginated results, and export search data in JSON format. The application runs entirely in the browser without requiring backend infrastructure.
+**[pcwadarong/chaeditor](https://github.com/pcwadarong/chaeditor)** `MIT`  
+Chaeditor provides reusable components for building Markdown editing interfaces in React applications. Developers can integrate text editing, formatting toolbars, document previews, mathematical notation, and embedded media independently. Its adapter architecture separates application-specific upload mechanisms, attachment handling, and link previews from the editor itself. Customizable themes and replaceable interface components allow integration with existing design systems and application frameworks.
 
-## Infrastructure & DevOps
+**[thegeekyb0y/npmsearch](https://github.com/thegeekyb0y/npmsearch)** `MIT`  
+npmsearch provides a streamlined interface for discovering and evaluating packages from the npm registry. Developers can inspect package metadata, version history, download statistics, dependencies, estimated installation sizes, and module format compatibility. The application highlights outdated dependencies and provides maintainer profiles with aggregated package statistics. Its architecture combines incremental content loading, caching, and virtualized search results to improve browsing responsiveness.
 
-**[meoyawn/spaniel](https://github.com/meoyawn/spaniel)** `MIT`  
-Spaniel collects distributed application traces through OpenTelemetry and stores them in SQLite, making recorded spans immediately accessible without a separate indexing pipeline. Its event-driven query mechanism waits for specified spans to arrive and validates trace relationships before returning results. The backend detects malformed identifiers, conflicting spans, missing parent references, and circular dependencies, supporting application debugging and automated integration testing.
-
-## Data & Storage
-
-**[luisfer/rosemary-js](https://github.com/luisfer/rosemary-js)** `MIT`  
-Rosemary.js provides a graph-based knowledge store for organizing information through interconnected nodes, tags, and typed relationships. The library supports fuzzy search, graph traversal, relationship inference, concept resolution, and data visualization. Information is persisted in a local JSON file and accessible through a JavaScript API, command-line interface, and HTTP endpoints. An optional LLM integration layer enables structured knowledge retrieval and context preparation for AI agents.
-
-## Media & Entertainment
-
-**[revolover00/Listen2song](https://github.com/revolover00/Listen2song)** `MIT`  
-Listen2song combines browser-based music playback with automatic lyrics retrieval from Genius and synchronized karaoke-style captions. Users can import MP3 files and ZIP archives containing music alongside timestamped LRC files. The player highlights lyrics during playback, prioritizes locally supplied subtitles, and caches retrieved lyrics to reduce network requests. Standard playback controls include volume adjustment, seeking, shuffle, and repeat modes.
+**[nairihar/funthreads](https://github.com/nairihar/funthreads)** `MIT`  
+Funthreads simplifies multithreaded programming in Node.js by providing an abstraction over the native worker_threads module. Developers can execute computationally intensive operations in separate threads without blocking the main event loop. The library supports synchronous and asynchronous functions, parameter passing, error handling, and module loading within worker threads. A Promise-based interface simplifies integration with existing asynchronous application workflows.
 
 ## Applications & Productivity
 
-**[alroniks/yazio-dashboard](https://github.com/alroniks/yazio-dashboard)** `MIT`  
-Yazio Dashboard provides a browser-based interface for exploring personal nutrition tracking data collected through Yazio. The application presents dietary information through responsive, interactive charts, helping users examine their eating patterns and daily nutritional records. Built with React and Next.js, it supports local deployment, light and dark interface themes, and printable reports for personal reference or sharing with nutrition specialists.
+**[foeed/FvgGold-EA](https://github.com/foeed/FvgGold-EA)** `MIT`  
+FvgGold implements an automated trading strategy for the XAUUSD instrument using Fair Value Gap detection and Order Block analysis. The application evaluates market conditions through a configurable scoring mechanism, trend indicators, and trading session filters. It includes position management, stop-loss and take-profit controls, daily loss limits, and an integrated monitoring dashboard. The MQL5 source code allows users to inspect and modify the trading logic.
 
 ---
 

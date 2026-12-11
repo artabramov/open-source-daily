@@ -17,6 +17,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[konh/SmartReader](https://github.com/konh/SmartReader)** `MIT` — A personalized news aggregator with AI-powered summarization and adaptive content ranking. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[mavrikant/OptimalTaskPlanner](https://github.com/mavrikant/OptimalTaskPlanner)** `MIT` — Optimal task and resource scheduling application powered by Google OR-Tools CP-SAT. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[alroniks/yazio-dashboard](https://github.com/alroniks/yazio-dashboard)** `MIT` — A self-hosted dashboard for visualizing and analyzing nutrition data from Yazio. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
+- **[foeed/FvgGold-EA](https://github.com/foeed/FvgGold-EA)** `MIT` — An automated gold trading bot for MetaTrader 5 with configurable strategy and risk management. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 
 ## Data & Storage
 
@@ -35,6 +36,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 ## Networking & Communication
 
 - **[manjurulhoque/django-social-network](https://github.com/manjurulhoque/django-social-network)** `MIT` — An open-source social networking platform with real-time messaging and interactive news feeds. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
+- **[vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM)** `LGPL-3.0` — A lightweight Arduino library for cellular and AT-command-based network communication modules. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 
 ## Security & Privacy
 
@@ -50,3 +52,6 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[aceiny/nestjs-nominatim](https://github.com/aceiny/nestjs-nominatim)** `MIT` — A NestJS library for integrating Nominatim geocoding services with configurable caching. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[jmrozanec/cron-utils](https://github.com/jmrozanec/cron-utils)** `Apache-2.0` — A Java library for parsing, validating, converting, and describing cron expressions. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[mrhx01/gix01](https://github.com/mrhx01/gix01)** `MIT` — A browser-based GitHub search and analytics tool with advanced filtering and data export. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
+- **[nairihar/funthreads](https://github.com/nairihar/funthreads)** `MIT` — A lightweight Node.js library for executing JavaScript functions in separate worker threads. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
+- **[pcwadarong/chaeditor](https://github.com/pcwadarong/chaeditor)** `MIT` — A composable Markdown editor toolkit for React with customizable components and rich media support. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
+- **[thegeekyb0y/npmsearch](https://github.com/thegeekyb0y/npmsearch)** `MIT` — A minimalist npm registry explorer with package analytics and keyboard-driven navigation. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
