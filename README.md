@@ -1,27 +1,29 @@
 # Open Source Daily
 
-Friday, December 11, 2026
+Saturday, December 12, 2026
 
-## Networking & Communication
+## AI & Machine Learning
 
-**[vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM)** `LGPL-3.0`  
-TinyGSM simplifies internet connectivity for microcontrollers and embedded devices by providing a unified interface for communication modules from different manufacturers. The library supports GSM, GPRS, LTE, LTE-M, NB-IoT, and selected Wi-Fi modules, abstracting device-specific AT commands behind the standard Arduino networking interface. It enables TCP and, on compatible hardware, encrypted connections, allowing developers to integrate existing HTTP and MQTT libraries into connected embedded applications.
+**[vrn21/bouvet](https://github.com/vrn21/bouvet)** `MIT`  
+Bouvet provides temporary execution environments for AI agents through the Model Context Protocol. Built in Rust, it uses Firecracker microVMs to isolate code execution from the host operating system. Agents can create and destroy sandboxes, execute programs, run shell commands, and manage files through a standardized interface. The system supports multiple programming languages, pre-initialized virtual machine pools, and self-hosted deployment.
 
 ## Software Development
 
-**[pcwadarong/chaeditor](https://github.com/pcwadarong/chaeditor)** `MIT`  
-Chaeditor provides reusable components for building Markdown editing interfaces in React applications. Developers can integrate text editing, formatting toolbars, document previews, mathematical notation, and embedded media independently. Its adapter architecture separates application-specific upload mechanisms, attachment handling, and link previews from the editor itself. Customizable themes and replaceable interface components allow integration with existing design systems and application frameworks.
+**[tavernari/DIContainer](https://github.com/tavernari/DIContainer)** `MIT`  
+DIContainer simplifies dependency management in Swift applications through a unified registration and resolution interface. Developers can register dependencies by type, identifier, or a combination of both, and access them directly or through property wrappers. The library supports lazy initialization, circular dependencies, optional dependency resolution, and concurrent access. Its architecture accommodates Swift 6 strict concurrency requirements and integrates through Swift Package Manager.
 
-**[thegeekyb0y/npmsearch](https://github.com/thegeekyb0y/npmsearch)** `MIT`  
-npmsearch provides a streamlined interface for discovering and evaluating packages from the npm registry. Developers can inspect package metadata, version history, download statistics, dependencies, estimated installation sizes, and module format compatibility. The application highlights outdated dependencies and provides maintainer profiles with aggregated package statistics. Its architecture combines incremental content loading, caching, and virtualized search results to improve browsing responsiveness.
+**[mts88/github-control-center](https://github.com/mts88/github-control-center)** `MIT`  
+GitHub Control Center consolidates pull request management and code review workflows within Visual Studio Code. Developers can track review requests, inspect changed files, compare revisions, participate in discussion threads, approve changes, and merge pull requests without switching branches. The extension provides configurable notifications, repository filtering, and CI status indicators. Optional Claude Code integration generates review summaries highlighting significant changes and potential risk areas.
 
-**[nairihar/funthreads](https://github.com/nairihar/funthreads)** `MIT`  
-Funthreads simplifies multithreaded programming in Node.js by providing an abstraction over the native worker_threads module. Developers can execute computationally intensive operations in separate threads without blocking the main event loop. The library supports synchronous and asynchronous functions, parameter passing, error handling, and module loading within worker threads. A Promise-based interface simplifies integration with existing asynchronous application workflows.
+## Networking & Communication
 
-## Applications & Productivity
+**[ali-heidari/Aixker-Agent](https://github.com/ali-heidari/Aixker-Agent)** `Apache-2.0`  
+AIxKer implements distributed Layer 4 load balancing using reinforcement learning and eBPF/XDP. Each node runs an agent that evaluates local resource utilization and redirects new TCP connections to available peers when overloaded. Packet redirection occurs before traffic reaches the conventional TCP stack. Nodes discover each other through a UDP multicast gossip protocol, eliminating the need for a centralized load balancing coordinator.
 
-**[foeed/FvgGold-EA](https://github.com/foeed/FvgGold-EA)** `MIT`  
-FvgGold implements an automated trading strategy for the XAUUSD instrument using Fair Value Gap detection and Order Block analysis. The application evaluates market conditions through a configurable scoring mechanism, trend indicators, and trading session filters. It includes position management, stop-loss and take-profit controls, daily loss limits, and an integrated monitoring dashboard. The MQL5 source code allows users to inspect and modify the trading logic.
+## Science & Education
+
+**[lianeheidemann/rpg-esim-python](https://github.com/lianeheidemann/rpg-esim-python)** `MIT`  
+RPG ESIM Python simulates event camera output from timestamped image sequences, providing a research tool for neuromorphic vision and computer vision experiments. It models pixel-level intensity changes, configurable contrast thresholds, sensor noise, refractory periods, and motion blur. The simulator offers a command-line interface, a reusable Python API, event stream visualization, and data export capabilities without requiring ROS or a C++ toolchain.
 
 ---
 

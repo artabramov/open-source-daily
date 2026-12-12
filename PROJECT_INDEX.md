@@ -5,6 +5,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 ## AI & Machine Learning
 
 - **[ikhsan3adi/gemini-web2api](https://github.com/ikhsan3adi/gemini-web2api)** `MIT` — A lightweight proxy exposing Google Gemini's web interface through OpenAI-compatible and Anthropic-compatible APIs. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
+- **[vrn21/bouvet](https://github.com/vrn21/bouvet)** `MIT` — An MCP server providing isolated code execution environments for AI agents using Firecracker microVMs. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 
 ## Applications & Productivity
 
@@ -37,6 +38,11 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 
 - **[manjurulhoque/django-social-network](https://github.com/manjurulhoque/django-social-network)** `MIT` — An open-source social networking platform with real-time messaging and interactive news feeds. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM)** `LGPL-3.0` — A lightweight Arduino library for cellular and AT-command-based network communication modules. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
+- **[ali-heidari/Aixker-Agent](https://github.com/ali-heidari/Aixker-Agent)** `Apache-2.0` — A distributed Linux load balancer combining reinforcement learning with kernel-level packet routing. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
+
+## Science & Education
+
+- **[lianeheidemann/rpg-esim-python](https://github.com/lianeheidemann/rpg-esim-python)** `MIT` — A pure-Python event camera simulator based on the original ESIM event-generation model. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 
 ## Security & Privacy
 
@@ -55,3 +61,5 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[nairihar/funthreads](https://github.com/nairihar/funthreads)** `MIT` — A lightweight Node.js library for executing JavaScript functions in separate worker threads. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 - **[pcwadarong/chaeditor](https://github.com/pcwadarong/chaeditor)** `MIT` — A composable Markdown editor toolkit for React with customizable components and rich media support. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 - **[thegeekyb0y/npmsearch](https://github.com/thegeekyb0y/npmsearch)** `MIT` — A minimalist npm registry explorer with package analytics and keyboard-driven navigation. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
+- **[mts88/github-control-center](https://github.com/mts88/github-control-center)** `MIT` — A VSCode extension for managing GitHub pull requests and conducting integrated code reviews. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
+- **[tavernari/DIContainer](https://github.com/tavernari/DIContainer)** `MIT` — A lightweight, thread-safe dependency injection container for Swift applications with lazy resolution support. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
