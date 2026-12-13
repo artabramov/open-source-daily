@@ -19,6 +19,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[mavrikant/OptimalTaskPlanner](https://github.com/mavrikant/OptimalTaskPlanner)** `MIT` — Optimal task and resource scheduling application powered by Google OR-Tools CP-SAT. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[alroniks/yazio-dashboard](https://github.com/alroniks/yazio-dashboard)** `MIT` — A self-hosted dashboard for visualizing and analyzing nutrition data from Yazio. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[foeed/FvgGold-EA](https://github.com/foeed/FvgGold-EA)** `MIT` — An automated gold trading bot for MetaTrader 5 with configurable strategy and risk management. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
+- **[luanroger/dropnote](https://github.com/luanroger/dropnote)** `MIT` — A self-hosted web application for creating, editing, and sharing text notes without registration. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
 
 ## Data & Storage
 
@@ -63,3 +64,10 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[thegeekyb0y/npmsearch](https://github.com/thegeekyb0y/npmsearch)** `MIT` — A minimalist npm registry explorer with package analytics and keyboard-driven navigation. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 - **[mts88/github-control-center](https://github.com/mts88/github-control-center)** `MIT` — A VSCode extension for managing GitHub pull requests and conducting integrated code reviews. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 - **[tavernari/DIContainer](https://github.com/tavernari/DIContainer)** `MIT` — A lightweight, thread-safe dependency injection container for Swift applications with lazy resolution support. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
+- **[emreyarligan/enum-concern](https://github.com/emreyarligan/enum-concern)** `MIT` — A PHP library extending native enumerations with Laravel Collections and utility methods. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
+- **[hani-q/qstack](https://github.com/hani-q/qstack)** `MIT` — An AI-assisted development toolkit for structured planning, controlled execution, and code review. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
+- **[xhd2015/xgo](https://github.com/xhd2015/xgo)** `MIT` — A comprehensive Go testing toolkit with mocking, execution tracing, and incremental code coverage. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
+
+## Systems & Hardware
+
+- **[jtnqr/ssh-ksu](https://github.com/jtnqr/ssh-ksu)** `GPL-3.0` — A self-contained SSH server and Unix command-line environment for rooted Android devices. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))

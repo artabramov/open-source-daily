@@ -1,29 +1,27 @@
 # Open Source Daily
 
-Saturday, December 12, 2026
+Sunday, December 13, 2026
 
-## AI & Machine Learning
+## Applications & Productivity
 
-**[vrn21/bouvet](https://github.com/vrn21/bouvet)** `MIT`  
-Bouvet provides temporary execution environments for AI agents through the Model Context Protocol. Built in Rust, it uses Firecracker microVMs to isolate code execution from the host operating system. Agents can create and destroy sandboxes, execute programs, run shell commands, and manage files through a standardized interface. The system supports multiple programming languages, pre-initialized virtual machine pools, and self-hosted deployment.
+**[luanroger/dropnote](https://github.com/luanroger/dropnote)** `MIT`  
+Dropnote provides a browser-based environment for creating and sharing formatted text notes without requiring user accounts. The application includes a visual editor, Markdown formatting, embedded images, syntax-highlighted code blocks, and automatic saving. Notes can be shared through unique URLs. Built with Next.js and TypeScript, the application uses MongoDB for data storage and supports independent deployment through Docker.
 
 ## Software Development
 
-**[tavernari/DIContainer](https://github.com/tavernari/DIContainer)** `MIT`  
-DIContainer simplifies dependency management in Swift applications through a unified registration and resolution interface. Developers can register dependencies by type, identifier, or a combination of both, and access them directly or through property wrappers. The library supports lazy initialization, circular dependencies, optional dependency resolution, and concurrent access. Its architecture accommodates Swift 6 strict concurrency requirements and integrates through Swift Package Manager.
+**[emreyarligan/enum-concern](https://github.com/emreyarligan/enum-concern)** `MIT`  
+EnumConcern extends native PHP enumerations through a reusable trait powered by Laravel Collections. The library provides methods for retrieving, filtering, comparing, transforming, and serializing enumeration values. It supports both integer-backed and string-backed enums, including custom value transformations. Developers can use its unified interface to simplify enumeration handling and reduce repetitive code across PHP applications.
 
-**[mts88/github-control-center](https://github.com/mts88/github-control-center)** `MIT`  
-GitHub Control Center consolidates pull request management and code review workflows within Visual Studio Code. Developers can track review requests, inspect changed files, compare revisions, participate in discussion threads, approve changes, and merge pull requests without switching branches. The extension provides configurable notifications, repository filtering, and CI status indicators. Optional Claude Code integration generates review summaries highlighting significant changes and potential risk areas.
+**[hani-q/qstack](https://github.com/hani-q/qstack)** `MIT`  
+QStack provides a structured engineering workflow for AI coding agents, covering implementation planning, task execution, code review, and documentation of development outcomes. The toolkit converts plans into numbered HTML documents and task boards, records implementation decisions, and evaluates completed work against original requirements. It supports parallel task execution, independent reviews, and reuse of engineering knowledge across development sessions.
 
-## Networking & Communication
+**[xhd2015/xgo](https://github.com/xhd2015/xgo)** `MIT`  
+Xgo extends the standard Go testing workflow through source code instrumentation and runtime interception. The toolkit enables developers to replace functions, methods, and variables during tests, including goroutine-scoped mocking. It provides hierarchical execution traces, interactive test exploration, and incremental code coverage analysis. Xgo integrates with existing Go projects through command-line wrappers around standard compilation and testing commands.
 
-**[ali-heidari/Aixker-Agent](https://github.com/ali-heidari/Aixker-Agent)** `Apache-2.0`  
-AIxKer implements distributed Layer 4 load balancing using reinforcement learning and eBPF/XDP. Each node runs an agent that evaluates local resource utilization and redirects new TCP connections to available peers when overloaded. Packet redirection occurs before traffic reaches the conventional TCP stack. Nodes discover each other through a UDP multicast gossip protocol, eliminating the need for a centralized load balancing coordinator.
+## Systems & Hardware
 
-## Science & Education
-
-**[lianeheidemann/rpg-esim-python](https://github.com/lianeheidemann/rpg-esim-python)** `MIT`  
-RPG ESIM Python simulates event camera output from timestamped image sequences, providing a research tool for neuromorphic vision and computer vision experiments. It models pixel-level intensity changes, configurable contrast thresholds, sensor noise, refractory periods, and motion blur. The simulator offers a command-line interface, a reusable Python API, event stream visualization, and data export capabilities without requiring ROS or a C++ toolchain.
+**[jtnqr/ssh-ksu](https://github.com/jtnqr/ssh-ksu)** `GPL-3.0`  
+SSH-KSU provides a self-contained Unix command-line environment for rooted Android devices using statically compiled binaries. It combines OpenSSH, Bash, rsync, tmux, htop, and Nano without requiring Termux or external shared libraries. The project uses isolated mount namespaces and provides a built-in management interface for service configuration, authentication key management, and log inspection. Public-key authentication is enabled by default.
 
 ---
 
