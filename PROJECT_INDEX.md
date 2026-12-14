@@ -6,6 +6,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 
 - **[ikhsan3adi/gemini-web2api](https://github.com/ikhsan3adi/gemini-web2api)** `MIT` — A lightweight proxy exposing Google Gemini's web interface through OpenAI-compatible and Anthropic-compatible APIs. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[vrn21/bouvet](https://github.com/vrn21/bouvet)** `MIT` — An MCP server providing isolated code execution environments for AI agents using Firecracker microVMs. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
+- **[kumes/chatAI4R](https://github.com/kumes/chatAI4R)** `Artistic-2.0` — An R toolkit for integrating language models into data analysis and development workflows. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 
 ## Applications & Productivity
 
@@ -20,6 +21,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[alroniks/yazio-dashboard](https://github.com/alroniks/yazio-dashboard)** `MIT` — A self-hosted dashboard for visualizing and analyzing nutrition data from Yazio. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[foeed/FvgGold-EA](https://github.com/foeed/FvgGold-EA)** `MIT` — An automated gold trading bot for MetaTrader 5 with configurable strategy and risk management. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 - **[luanroger/dropnote](https://github.com/luanroger/dropnote)** `MIT` — A self-hosted web application for creating, editing, and sharing text notes without registration. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
+- **[doctorlai/VideoDownloadHelper](https://github.com/doctorlai/VideoDownloadHelper)** `MIT` — A browser extension for detecting and downloading video, audio, and image files. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 
 ## Data & Storage
 
@@ -40,6 +42,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[manjurulhoque/django-social-network](https://github.com/manjurulhoque/django-social-network)** `MIT` — An open-source social networking platform with real-time messaging and interactive news feeds. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM)** `LGPL-3.0` — A lightweight Arduino library for cellular and AT-command-based network communication modules. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 - **[ali-heidari/Aixker-Agent](https://github.com/ali-heidari/Aixker-Agent)** `Apache-2.0` — A distributed Linux load balancer combining reinforcement learning with kernel-level packet routing. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
+- **[ctyar/pingct](https://github.com/ctyar/pingct)** `MIT` — A command-line utility for continuous network connectivity monitoring and automated connection troubleshooting. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 
 ## Science & Education
 
@@ -48,6 +51,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 ## Security & Privacy
 
 - **[wilburhimself/gem_guard](https://github.com/wilburhimself/gem_guard)** `MIT` — A Ruby dependency security scanner with typosquatting detection and SBOM generation. ([2026-12-06](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-06.md))
+- **[k2/EhTrace](https://github.com/k2/EhTrace)** `AGPL-3.0` — A Windows binary instrumentation framework for execution tracing, coverage analysis, and security research. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 
 ## Software Development
 
@@ -67,6 +71,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[emreyarligan/enum-concern](https://github.com/emreyarligan/enum-concern)** `MIT` — A PHP library extending native enumerations with Laravel Collections and utility methods. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
 - **[hani-q/qstack](https://github.com/hani-q/qstack)** `MIT` — An AI-assisted development toolkit for structured planning, controlled execution, and code review. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
 - **[xhd2015/xgo](https://github.com/xhd2015/xgo)** `MIT` — A comprehensive Go testing toolkit with mocking, execution tracing, and incremental code coverage. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
+- **[quangshuynh/repo-radar](https://github.com/quangshuynh/repo-radar)** `MIT` — A personalized GitHub discovery tool for finding repositories and open-source contribution opportunities. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 
 ## Systems & Hardware
 

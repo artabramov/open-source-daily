@@ -1,27 +1,31 @@
 # Open Source Daily
 
-Sunday, December 13, 2026
+Monday, December 14, 2026
 
-## Applications & Productivity
+## Networking & Communication
 
-**[luanroger/dropnote](https://github.com/luanroger/dropnote)** `MIT`  
-Dropnote provides a browser-based environment for creating and sharing formatted text notes without requiring user accounts. The application includes a visual editor, Markdown formatting, embedded images, syntax-highlighted code blocks, and automatic saving. Notes can be shared through unique URLs. Built with Next.js and TypeScript, the application uses MongoDB for data storage and supports independent deployment through Docker.
+**[ctyar/pingct](https://github.com/ctyar/pingct)** `MIT`  
+Pingct monitors network connectivity and automatically performs diagnostic checks when connection problems occur. The utility supports ICMP ping, DNS resolution, and HTTP requests to configurable endpoints, helping users investigate connectivity failures. It provides adjustable monitoring intervals, response time thresholds, and configurable commands triggered by connection status changes. Built with C# and .NET, it can be installed as a global command-line tool.
 
 ## Software Development
 
-**[emreyarligan/enum-concern](https://github.com/emreyarligan/enum-concern)** `MIT`  
-EnumConcern extends native PHP enumerations through a reusable trait powered by Laravel Collections. The library provides methods for retrieving, filtering, comparing, transforming, and serializing enumeration values. It supports both integer-backed and string-backed enums, including custom value transformations. Developers can use its unified interface to simplify enumeration handling and reduce repetitive code across PHP applications.
+**[quangshuynh/repo-radar](https://github.com/quangshuynh/repo-radar)** `MIT`  
+Repo Radar helps developers discover GitHub repositories and contribution opportunities based on their interests, starred projects, public portfolios, and previous feedback. Its recommendation engine ranks candidates using relevance, activity, quality, and novelty signals without relying on language models. The application provides a local web interface and command-line tools for managing preferences, filtering recommendations, and synchronizing starred repositories.
 
-**[hani-q/qstack](https://github.com/hani-q/qstack)** `MIT`  
-QStack provides a structured engineering workflow for AI coding agents, covering implementation planning, task execution, code review, and documentation of development outcomes. The toolkit converts plans into numbered HTML documents and task boards, records implementation decisions, and evaluates completed work against original requirements. It supports parallel task execution, independent reviews, and reuse of engineering knowledge across development sessions.
+## AI & Machine Learning
 
-**[xhd2015/xgo](https://github.com/xhd2015/xgo)** `MIT`  
-Xgo extends the standard Go testing workflow through source code instrumentation and runtime interception. The toolkit enables developers to replace functions, methods, and variables during tests, including goroutine-scoped mocking. It provides hierarchical execution traces, interactive test exploration, and incremental code coverage analysis. Xgo integrates with existing Go projects through command-line wrappers around standard compilation and testing commands.
+**[kumes/chatAI4R](https://github.com/kumes/chatAI4R)** `Artistic-2.0`  
+chatAI4R integrates multiple artificial intelligence services into the R programming environment through a layered architecture. The package provides conversational interfaces, text embeddings, image analysis, statistical result interpretation, and document processing. It also supports collaborative workflows involving multiple AI agents, automated generation of R functions, and software documentation. Researchers and developers can incorporate these capabilities directly into existing analytical workflows.
 
-## Systems & Hardware
+## Applications & Productivity
 
-**[jtnqr/ssh-ksu](https://github.com/jtnqr/ssh-ksu)** `GPL-3.0`  
-SSH-KSU provides a self-contained Unix command-line environment for rooted Android devices using statically compiled binaries. It combines OpenSSH, Bash, rsync, tmux, htop, and Nano without requiring Termux or external shared libraries. The project uses isolated mount namespaces and provides a built-in management interface for service configuration, authentication key management, and log inspection. Public-key authentication is enabled by default.
+**[doctorlai/VideoDownloadHelper](https://github.com/doctorlai/VideoDownloadHelper)** `MIT`  
+Simple Video Download Helper identifies downloadable multimedia resources on web pages using site-specific parsers and generic extraction mechanisms. The extension supports video, audio, and image files, individual and batch downloads, contextual menus, and keyboard shortcuts. Built on Chrome Manifest V3, it processes media URLs locally without external runtime dependencies and provides a multilingual interface.
+
+## Security & Privacy
+
+**[k2/EhTrace](https://github.com/k2/EhTrace)** `AGPL-3.0`  
+EhTrace enables runtime analysis of Windows executables without requiring source code or modifications to target binaries. The framework uses vectored exception handling and basic block stepping to monitor program execution, register states, and code coverage. It includes components for control flow visualization, symbol resolution, stack analysis, and AFL-compatible fuzzing, supporting software testing, reverse engineering, and security research.
 
 ---
 
