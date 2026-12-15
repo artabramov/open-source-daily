@@ -1,31 +1,29 @@
 # Open Source Daily
 
-Monday, December 14, 2026
+Tuesday, December 15, 2026
 
-## Networking & Communication
+## Data & Storage
 
-**[ctyar/pingct](https://github.com/ctyar/pingct)** `MIT`  
-Pingct monitors network connectivity and automatically performs diagnostic checks when connection problems occur. The utility supports ICMP ping, DNS resolution, and HTTP requests to configurable endpoints, helping users investigate connectivity failures. It provides adjustable monitoring intervals, response time thresholds, and configurable commands triggered by connection status changes. Built with C# and .NET, it can be installed as a global command-line tool.
+**[tigawanna/kenya_wards_geojson_data](https://github.com/tigawanna/kenya_wards_geojson_data)** `MIT`  
+Kenya Geospatial Data provides tools for downloading, transforming, and importing administrative boundary data covering Kenya's 47 counties, 290 constituencies, and 1,450 wards. The project automates coordinate reprojection, GeoJSON generation, database schema creation, and data population. It supports PostgreSQL with PostGIS, PGlite, Cloudflare D1, and SQLite with SpatiaLite, enabling developers to incorporate geographic information into applications and perform spatial queries.
+
+## Infrastructure & DevOps
+
+**[krivahtoo/stamon](https://github.com/krivahtoo/stamon)** `MIT`  
+Stamon provides self-hosted infrastructure monitoring through a web-based dashboard. It monitors websites, network endpoints, databases, Docker containers, and background processes using configurable health checks. The platform includes availability statistics, response time tracking, maintenance scheduling, notification integrations, and public status pages. Built with Rust and SvelteKit, it uses SQLite for persistent storage and supports containerized deployment.
 
 ## Software Development
 
-**[quangshuynh/repo-radar](https://github.com/quangshuynh/repo-radar)** `MIT`  
-Repo Radar helps developers discover GitHub repositories and contribution opportunities based on their interests, starred projects, public portfolios, and previous feedback. Its recommendation engine ranks candidates using relevance, activity, quality, and novelty signals without relying on language models. The application provides a local web interface and command-line tools for managing preferences, filtering recommendations, and synchronizing starred repositories.
+**[ilramdhan/holidayApi](https://github.com/ilramdhan/holidayApi)** `MIT`  
+Holiday API Indonesia provides a self-hosted REST service for accessing national holiday and collective leave data based on Indonesian government regulations. Written in Go, it uses SQLite for persistent storage and supports date-based queries, holiday classification, and administrative data management. The service includes JWT authentication, role-based access control, audit logging, rate limiting, interactive API documentation, and containerized deployment.
 
-## AI & Machine Learning
-
-**[kumes/chatAI4R](https://github.com/kumes/chatAI4R)** `Artistic-2.0`  
-chatAI4R integrates multiple artificial intelligence services into the R programming environment through a layered architecture. The package provides conversational interfaces, text embeddings, image analysis, statistical result interpretation, and document processing. It also supports collaborative workflows involving multiple AI agents, automated generation of R functions, and software documentation. Researchers and developers can incorporate these capabilities directly into existing analytical workflows.
+**[oakkaya/edb-debugger-mcp](https://github.com/oakkaya/edb-debugger-mcp)** `MIT`  
+EDB Debugger MCP connects debugging and binary analysis tools with AI assistants through the Model Context Protocol. Built in Python, the server uses an asynchronous GDB backend to provide program execution control, breakpoint management, memory inspection, disassembly, and structured debugging results. The project also integrates several reverse engineering platforms and supports containerized deployment, allowing developers to incorporate debugging capabilities into AI-assisted development workflows.
 
 ## Applications & Productivity
 
-**[doctorlai/VideoDownloadHelper](https://github.com/doctorlai/VideoDownloadHelper)** `MIT`  
-Simple Video Download Helper identifies downloadable multimedia resources on web pages using site-specific parsers and generic extraction mechanisms. The extension supports video, audio, and image files, individual and batch downloads, contextual menus, and keyboard shortcuts. Built on Chrome Manifest V3, it processes media URLs locally without external runtime dependencies and provides a multilingual interface.
-
-## Security & Privacy
-
-**[k2/EhTrace](https://github.com/k2/EhTrace)** `AGPL-3.0`  
-EhTrace enables runtime analysis of Windows executables without requiring source code or modifications to target binaries. The framework uses vectored exception handling and basic block stepping to monitor program execution, register states, and code coverage. It includes components for control flow visualization, symbol resolution, stack analysis, and AFL-compatible fuzzing, supporting software testing, reverse engineering, and security research.
+**[raghuramsirigiri/raghuram-skills](https://github.com/raghuramsirigiri/raghuram-skills)** `MIT`  
+Raghuram Skills provides a collection of independently installable AI agent extensions for data visualization, reporting, content creation, and document analysis. Its bundled JavaScript libraries generate interactive dashboards, presentations, and animated videos as self-contained HTML files without external runtime dependencies. Additional skills extract decisions from meeting transcripts, summarize business communications, compare reporting periods, and identify inconsistencies in analytical documents.
 
 ---
 

@@ -22,15 +22,18 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[foeed/FvgGold-EA](https://github.com/foeed/FvgGold-EA)** `MIT` — An automated gold trading bot for MetaTrader 5 with configurable strategy and risk management. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 - **[luanroger/dropnote](https://github.com/luanroger/dropnote)** `MIT` — A self-hosted web application for creating, editing, and sharing text notes without registration. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
 - **[doctorlai/VideoDownloadHelper](https://github.com/doctorlai/VideoDownloadHelper)** `MIT` — A browser extension for detecting and downloading video, audio, and image files. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
+- **[raghuramsirigiri/raghuram-skills](https://github.com/raghuramsirigiri/raghuram-skills)** `MIT` — An AI-assisted toolkit for creating dashboards, reports, presentations, and analytical content. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 
 ## Data & Storage
 
 - **[onyx-og/docstack](https://github.com/onyx-og/docstack)** `CC-BY-SA-4.0` — A modular framework for managing NoSQL document databases built around PouchDB. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[luisfer/rosemary-js](https://github.com/luisfer/rosemary-js)** `MIT` — A lightweight JavaScript knowledge graph library with search, visualization, and AI agent integration. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
+- **[tigawanna/kenya_wards_geojson_data](https://github.com/tigawanna/kenya_wards_geojson_data)** `MIT` — A geospatial data processing toolkit for importing Kenya's administrative boundaries into spatial databases. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 
 ## Infrastructure & DevOps
 
 - **[meoyawn/spaniel](https://github.com/meoyawn/spaniel)** `MIT` — A lightweight OpenTelemetry tracing backend for rapid debugging and deterministic end-to-end testing. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
+- **[krivahtoo/stamon](https://github.com/krivahtoo/stamon)** `MIT` — A lightweight self-hosted monitoring platform for service availability, uptime tracking, and public status pages. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 
 ## Media & Entertainment
 
@@ -72,6 +75,8 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[hani-q/qstack](https://github.com/hani-q/qstack)** `MIT` — An AI-assisted development toolkit for structured planning, controlled execution, and code review. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
 - **[xhd2015/xgo](https://github.com/xhd2015/xgo)** `MIT` — A comprehensive Go testing toolkit with mocking, execution tracing, and incremental code coverage. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
 - **[quangshuynh/repo-radar](https://github.com/quangshuynh/repo-radar)** `MIT` — A personalized GitHub discovery tool for finding repositories and open-source contribution opportunities. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
+- **[ilramdhan/holidayApi](https://github.com/ilramdhan/holidayApi)** `MIT` — A self-hosted REST API for Indonesian national holidays and collective leave days. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
+- **[oakkaya/edb-debugger-mcp](https://github.com/oakkaya/edb-debugger-mcp)** `MIT` — An MCP server for AI-assisted debugging, binary analysis, and reverse engineering. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 
 ## Systems & Hardware
 
