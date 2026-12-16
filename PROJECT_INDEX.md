@@ -29,6 +29,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[onyx-og/docstack](https://github.com/onyx-og/docstack)** `CC-BY-SA-4.0` — A modular framework for managing NoSQL document databases built around PouchDB. ([2026-12-09](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-09.md))
 - **[luisfer/rosemary-js](https://github.com/luisfer/rosemary-js)** `MIT` — A lightweight JavaScript knowledge graph library with search, visualization, and AI agent integration. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[tigawanna/kenya_wards_geojson_data](https://github.com/tigawanna/kenya_wards_geojson_data)** `MIT` — A geospatial data processing toolkit for importing Kenya's administrative boundaries into spatial databases. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
+- **[yanlinlin82/tsv](https://github.com/yanlinlin82/tsv)** `MIT` — A lightweight command-line toolkit for manipulating tabular data, inspired by R's dplyr package. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 
 ## Infrastructure & DevOps
 
@@ -46,6 +47,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM)** `LGPL-3.0` — A lightweight Arduino library for cellular and AT-command-based network communication modules. ([2026-12-11](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-11.md))
 - **[ali-heidari/Aixker-Agent](https://github.com/ali-heidari/Aixker-Agent)** `Apache-2.0` — A distributed Linux load balancer combining reinforcement learning with kernel-level packet routing. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 - **[ctyar/pingct](https://github.com/ctyar/pingct)** `MIT` — A command-line utility for continuous network connectivity monitoring and automated connection troubleshooting. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
+- **[grobertson/Juiced](https://github.com/grobertson/Juiced)** `MIT` — A cross-platform terminal-based CyTube chat client inspired by classic IRC interfaces. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 
 ## Science & Education
 
@@ -55,6 +57,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 
 - **[wilburhimself/gem_guard](https://github.com/wilburhimself/gem_guard)** `MIT` — A Ruby dependency security scanner with typosquatting detection and SBOM generation. ([2026-12-06](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-06.md))
 - **[k2/EhTrace](https://github.com/k2/EhTrace)** `AGPL-3.0` — A Windows binary instrumentation framework for execution tracing, coverage analysis, and security research. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
+- **[kidager/dmarcaid](https://github.com/kidager/dmarcaid)** `Unlicense` — A command-line tool for analyzing email authentication and transport security reports. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 
 ## Software Development
 
@@ -77,6 +80,8 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[quangshuynh/repo-radar](https://github.com/quangshuynh/repo-radar)** `MIT` — A personalized GitHub discovery tool for finding repositories and open-source contribution opportunities. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 - **[ilramdhan/holidayApi](https://github.com/ilramdhan/holidayApi)** `MIT` — A self-hosted REST API for Indonesian national holidays and collective leave days. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[oakkaya/edb-debugger-mcp](https://github.com/oakkaya/edb-debugger-mcp)** `MIT` — An MCP server for AI-assisted debugging, binary analysis, and reverse engineering. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
+- **[dadadave80/lattice](https://github.com/dadadave80/lattice)** `MIT` — A modular Solidity library for building upgradeable smart contracts using the Diamond Standard. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
+- **[jshwi/constcheck](https://github.com/jshwi/constcheck)** `MIT` — A Python static analysis tool for identifying repeated string literals that could become constants. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 
 ## Systems & Hardware
 

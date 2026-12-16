@@ -1,29 +1,29 @@
 # Open Source Daily
 
-Tuesday, December 15, 2026
+Wednesday, December 16, 2026
 
 ## Data & Storage
 
-**[tigawanna/kenya_wards_geojson_data](https://github.com/tigawanna/kenya_wards_geojson_data)** `MIT`  
-Kenya Geospatial Data provides tools for downloading, transforming, and importing administrative boundary data covering Kenya's 47 counties, 290 constituencies, and 1,450 wards. The project automates coordinate reprojection, GeoJSON generation, database schema creation, and data population. It supports PostgreSQL with PostGIS, PGlite, Cloudflare D1, and SQLite with SpatiaLite, enabling developers to incorporate geographic information into applications and perform spatial queries.
+**[yanlinlin82/tsv](https://github.com/yanlinlin82/tsv)** `MIT`  
+TSV is a Perl-based command-line toolkit designed to simplify everyday tabular data processing without requiring a dedicated statistical computing environment. It supports filtering, sorting, transposing, joining, and merging tables, as well as modifying columns and generating summary statistics. Beyond tab-separated files, the toolkit handles CSV, Excel spreadsheets, and common bioinformatics formats such as BED and PSL. Its minimal dependencies make it convenient for shell-based data processing workflows.
 
-## Infrastructure & DevOps
+## Networking & Communication
 
-**[krivahtoo/stamon](https://github.com/krivahtoo/stamon)** `MIT`  
-Stamon provides self-hosted infrastructure monitoring through a web-based dashboard. It monitors websites, network endpoints, databases, Docker containers, and background processes using configurable health checks. The platform includes availability statistics, response time tracking, maintenance scheduling, notification integrations, and public status pages. Built with Rust and SvelteKit, it uses SQLite for persistent storage and supports containerized deployment.
+**[grobertson/Juiced](https://github.com/grobertson/Juiced)** `MIT`  
+Juiced brings CyTube's chat functionality to the terminal through an interface inspired by traditional IRC clients. It supports private messaging, username and command autocompletion, mention highlighting, message history, and real-time participant lists. Users can monitor currently playing media, connection status, and audience statistics without opening a browser. The client features customizable color schemes, asynchronous communication, and compatibility with Windows, Linux, and macOS.
 
 ## Software Development
 
-**[ilramdhan/holidayApi](https://github.com/ilramdhan/holidayApi)** `MIT`  
-Holiday API Indonesia provides a self-hosted REST service for accessing national holiday and collective leave data based on Indonesian government regulations. Written in Go, it uses SQLite for persistent storage and supports date-based queries, holiday classification, and administrative data management. The service includes JWT authentication, role-based access control, audit logging, rate limiting, interactive API documentation, and containerized deployment.
+**[dadadave80/lattice](https://github.com/dadadave80/lattice)** `MIT`  
+Lattice provides reusable components for building modular smart contracts based on the EIP-2535 Diamond Standard. Its architecture separates contract interfaces, business logic, and storage, allowing developers to combine functionality within a single upgradeable proxy. The library includes modules for token management, access control, governance, smart accounts, cross-chain communication, and decentralized finance integrations. Foundry-based tooling supports testing, deployment, and dependency management.
 
-**[oakkaya/edb-debugger-mcp](https://github.com/oakkaya/edb-debugger-mcp)** `MIT`  
-EDB Debugger MCP connects debugging and binary analysis tools with AI assistants through the Model Context Protocol. Built in Python, the server uses an asynchronous GDB backend to provide program execution control, breakpoint management, memory inspection, disassembly, and structured debugging results. The project also integrates several reverse engineering platforms and supports containerized deployment, allowing developers to incorporate debugging capabilities into AI-assisted development workflows.
+**[jshwi/constcheck](https://github.com/jshwi/constcheck)** `MIT`  
+Constcheck analyzes Python source code to identify repeated string literals that could be replaced with reusable constants, helping developers reduce duplication and improve maintainability. The tool provides a command-line interface and a programmatic API, with configurable repetition thresholds, minimum string lengths, and exclusion rules. It supports centralized configuration through pyproject.toml and integration into development workflows using pre-commit hooks.
 
-## Applications & Productivity
+## Security & Privacy
 
-**[raghuramsirigiri/raghuram-skills](https://github.com/raghuramsirigiri/raghuram-skills)** `MIT`  
-Raghuram Skills provides a collection of independently installable AI agent extensions for data visualization, reporting, content creation, and document analysis. Its bundled JavaScript libraries generate interactive dashboards, presentations, and animated videos as self-contained HTML files without external runtime dependencies. Additional skills extract decisions from meeting transcripts, summarize business communications, compare reporting periods, and identify inconsistencies in analytical documents.
+**[kidager/dmarcaid](https://github.com/kidager/dmarcaid)** `Unlicense`  
+Dmarcaid helps email administrators analyze DMARC aggregate reports, forensic reports, and TLS reporting data through a unified command-line interface. The tool automatically detects input formats, processes compressed archives, and consolidates reports by domain. It provides authentication statistics, identifies delivery security issues, and generates configuration recommendations. Filtering capabilities and structured JSON output support integration with automated email security monitoring workflows.
 
 ---
 
