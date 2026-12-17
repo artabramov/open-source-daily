@@ -1,29 +1,29 @@
 # Open Source Daily
 
-Wednesday, December 16, 2026
-
-## Data & Storage
-
-**[yanlinlin82/tsv](https://github.com/yanlinlin82/tsv)** `MIT`  
-TSV is a Perl-based command-line toolkit designed to simplify everyday tabular data processing without requiring a dedicated statistical computing environment. It supports filtering, sorting, transposing, joining, and merging tables, as well as modifying columns and generating summary statistics. Beyond tab-separated files, the toolkit handles CSV, Excel spreadsheets, and common bioinformatics formats such as BED and PSL. Its minimal dependencies make it convenient for shell-based data processing workflows.
-
-## Networking & Communication
-
-**[grobertson/Juiced](https://github.com/grobertson/Juiced)** `MIT`  
-Juiced brings CyTube's chat functionality to the terminal through an interface inspired by traditional IRC clients. It supports private messaging, username and command autocompletion, mention highlighting, message history, and real-time participant lists. Users can monitor currently playing media, connection status, and audience statistics without opening a browser. The client features customizable color schemes, asynchronous communication, and compatibility with Windows, Linux, and macOS.
+Thursday, December 17, 2026
 
 ## Software Development
 
-**[dadadave80/lattice](https://github.com/dadadave80/lattice)** `MIT`  
-Lattice provides reusable components for building modular smart contracts based on the EIP-2535 Diamond Standard. Its architecture separates contract interfaces, business logic, and storage, allowing developers to combine functionality within a single upgradeable proxy. The library includes modules for token management, access control, governance, smart accounts, cross-chain communication, and decentralized finance integrations. Foundry-based tooling supports testing, deployment, and dependency management.
+**[crovitche-1623/swiss-geo-bundle](https://github.com/crovitche-1623/swiss-geo-bundle)** `GPL-3.0`  
+SwissGeoBundle enables Symfony applications to integrate structured building addresses from Switzerland and Liechtenstein into their local databases. It provides address autocompletion, geographic data management, and access to building attributes, including construction status and residential usage. The bundle integrates with Doctrine ORM and Meilisearch, supporting scheduled data updates, address validation, offline access to imported records, and location-based statistical analysis.
 
-**[jshwi/constcheck](https://github.com/jshwi/constcheck)** `MIT`  
-Constcheck analyzes Python source code to identify repeated string literals that could be replaced with reusable constants, helping developers reduce duplication and improve maintainability. The tool provides a command-line interface and a programmatic API, with configurable repetition thresholds, minimum string lengths, and exclusion rules. It supports centralized configuration through pyproject.toml and integration into development workflows using pre-commit hooks.
+## AI & Machine Learning
+
+**[cjus/solrac](https://github.com/cjus/solrac)** `MIT`  
+Solrac is a self-hosted personal AI agent accessible through Telegram and a browser-based interface. It supports local language models through Ollama and LM Studio, alongside remote providers such as OpenRouter and Anthropic. The application incorporates speech recognition, speech synthesis, configurable permission policies, and spending limits. Interaction records and operational events are stored in SQLite for auditing and monitoring.
+
+**[alexandresanlim/mempool-mcp-server](https://github.com/alexandresanlim/mempool-mcp-server)** `MIT`  
+Mempool MCP Server enables AI assistants to retrieve Bitcoin blockchain and network information through the Model Context Protocol. It provides access to transaction details, block metadata, mining statistics, historical prices, transaction fee estimates, and unspent transaction outputs. The server supports both the public mempool.space API and locally hosted instances, including those running on Umbrel and MyNode, allowing users to query blockchain data through their preferred AI clients.
 
 ## Security & Privacy
 
-**[kidager/dmarcaid](https://github.com/kidager/dmarcaid)** `Unlicense`  
-Dmarcaid helps email administrators analyze DMARC aggregate reports, forensic reports, and TLS reporting data through a unified command-line interface. The tool automatically detects input formats, processes compressed archives, and consolidates reports by domain. It provides authentication statistics, identifies delivery security issues, and generates configuration recommendations. Filtering capabilities and structured JSON output support integration with automated email security monitoring workflows.
+**[eason-dev/csp-kit](https://github.com/eason-dev/csp-kit)** `MIT`  
+CSP Kit simplifies the creation and maintenance of Content Security Policies for web applications. It provides predefined security directives for more than 106 third-party services, including analytics, payment processing, authentication, and content delivery platforms. Developers can generate policies through a browser interface or a TypeScript API, define custom service configurations, generate cryptographic nonces, and configure violation reporting and environment-specific security rules.
+
+## Media & Entertainment
+
+**[bolonio/thea11ygame](https://github.com/bolonio/thea11ygame)** `MIT`  
+The A11y Game is a browser-based detective adventure designed around accessibility rather than visual storytelling. Players investigate locations, gather evidence, question suspects, and solve mysteries through textual descriptions of sensory experiences. The game supports keyboard navigation, dedicated screen reader and visual modes, English and Spanish localization, and independent progress saving for each language. Its modular engine allows contributors to create additional investigative episodes.
 
 ---
 

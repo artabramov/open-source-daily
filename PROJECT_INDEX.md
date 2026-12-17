@@ -7,6 +7,9 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[ikhsan3adi/gemini-web2api](https://github.com/ikhsan3adi/gemini-web2api)** `MIT` — A lightweight proxy exposing Google Gemini's web interface through OpenAI-compatible and Anthropic-compatible APIs. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[vrn21/bouvet](https://github.com/vrn21/bouvet)** `MIT` — An MCP server providing isolated code execution environments for AI agents using Firecracker microVMs. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 - **[kumes/chatAI4R](https://github.com/kumes/chatAI4R)** `Artistic-2.0` — An R toolkit for integrating language models into data analysis and development workflows. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
+- **[alexandresanlim/mempool-mcp-server](https://github.com/alexandresanlim/mempool-mcp-server)** `MIT` — An MCP server connecting AI assistants to public and self-hosted Bitcoin data sources. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
+- **[cjus/solrac](https://github.com/cjus/solrac)** `MIT` — A self-hosted personal AI agent with configurable language models and voice interaction. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
+
 
 ## Applications & Productivity
 
@@ -40,6 +43,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 
 - **[amirrezam75/skullking](https://github.com/amirrezam75/skullking)** `MIT` — An online multiplayer adaptation of the pirate-themed Skull King card game. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[revolover00/Listen2song](https://github.com/revolover00/Listen2song)** `MIT` — A web-based music player with automatic lyrics retrieval and synchronized karaoke captions. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
+- **[bolonio/thea11ygame](https://github.com/bolonio/thea11ygame)** `MIT` — An accessible text-based detective game designed primarily for players using screen readers. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 
 ## Networking & Communication
 
@@ -58,6 +62,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[wilburhimself/gem_guard](https://github.com/wilburhimself/gem_guard)** `MIT` — A Ruby dependency security scanner with typosquatting detection and SBOM generation. ([2026-12-06](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-06.md))
 - **[k2/EhTrace](https://github.com/k2/EhTrace)** `AGPL-3.0` — A Windows binary instrumentation framework for execution tracing, coverage analysis, and security research. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 - **[kidager/dmarcaid](https://github.com/kidager/dmarcaid)** `Unlicense` — A command-line tool for analyzing email authentication and transport security reports. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
+- **[eason-dev/csp-kit](https://github.com/eason-dev/csp-kit)** `MIT` — A TypeScript toolkit for generating Content Security Policies with predefined web service configurations. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 
 ## Software Development
 
@@ -82,6 +87,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[oakkaya/edb-debugger-mcp](https://github.com/oakkaya/edb-debugger-mcp)** `MIT` — An MCP server for AI-assisted debugging, binary analysis, and reverse engineering. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[dadadave80/lattice](https://github.com/dadadave80/lattice)** `MIT` — A modular Solidity library for building upgradeable smart contracts using the Diamond Standard. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[jshwi/constcheck](https://github.com/jshwi/constcheck)** `MIT` — A Python static analysis tool for identifying repeated string literals that could become constants. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
+- **[crovitche-1623/swiss-geo-bundle](https://github.com/crovitche-1623/swiss-geo-bundle)** `GPL-3.0` — A Symfony bundle for integrating Swiss and Liechtenstein building addresses into PHP applications. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 
 ## Systems & Hardware
 
