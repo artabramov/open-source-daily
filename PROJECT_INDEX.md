@@ -9,7 +9,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[kumes/chatAI4R](https://github.com/kumes/chatAI4R)** `Artistic-2.0` — An R toolkit for integrating language models into data analysis and development workflows. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 - **[alexandresanlim/mempool-mcp-server](https://github.com/alexandresanlim/mempool-mcp-server)** `MIT` — An MCP server connecting AI assistants to public and self-hosted Bitcoin data sources. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[cjus/solrac](https://github.com/cjus/solrac)** `MIT` — A self-hosted personal AI agent with configurable language models and voice interaction. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
-
+- **[tahamajs/NeuralOps](https://github.com/tahamajs/NeuralOps)** `MIT` — A framework for neural network optimization, model compression, and hardware-aware performance benchmarking. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 
 ## Applications & Productivity
 
@@ -26,6 +26,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[luanroger/dropnote](https://github.com/luanroger/dropnote)** `MIT` — A self-hosted web application for creating, editing, and sharing text notes without registration. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
 - **[doctorlai/VideoDownloadHelper](https://github.com/doctorlai/VideoDownloadHelper)** `MIT` — A browser extension for detecting and downloading video, audio, and image files. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 - **[raghuramsirigiri/raghuram-skills](https://github.com/raghuramsirigiri/raghuram-skills)** `MIT` — An AI-assisted toolkit for creating dashboards, reports, presentations, and analytical content. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
+- **[m4salah/herdr-plugin-last](https://github.com/m4salah/herdr-plugin-last)** `MIT` — A Herdr plugin providing tmux-style navigation between recently visited tabs and workspaces. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 
 ## Data & Storage
 
@@ -33,6 +34,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[luisfer/rosemary-js](https://github.com/luisfer/rosemary-js)** `MIT` — A lightweight JavaScript knowledge graph library with search, visualization, and AI agent integration. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[tigawanna/kenya_wards_geojson_data](https://github.com/tigawanna/kenya_wards_geojson_data)** `MIT` — A geospatial data processing toolkit for importing Kenya's administrative boundaries into spatial databases. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[yanlinlin82/tsv](https://github.com/yanlinlin82/tsv)** `MIT` — A lightweight command-line toolkit for manipulating tabular data, inspired by R's dplyr package. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
+- **[bootjp/elastickv](https://github.com/bootjp/elastickv)** `AGPL-3.0` — A self-hosted distributed storage engine supporting Redis, DynamoDB, S3, and SQS APIs. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 
 ## Infrastructure & DevOps
 
@@ -88,7 +90,9 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[dadadave80/lattice](https://github.com/dadadave80/lattice)** `MIT` — A modular Solidity library for building upgradeable smart contracts using the Diamond Standard. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[jshwi/constcheck](https://github.com/jshwi/constcheck)** `MIT` — A Python static analysis tool for identifying repeated string literals that could become constants. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[crovitche-1623/swiss-geo-bundle](https://github.com/crovitche-1623/swiss-geo-bundle)** `GPL-3.0` — A Symfony bundle for integrating Swiss and Liechtenstein building addresses into PHP applications. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
+- **[vitaliyboyko/seq-intellij-mcp](https://github.com/vitaliyboyko/seq-intellij-mcp)** `MIT` — A JetBrains IDE plugin for structured log analysis and AI-assisted debugging through MCP. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 
 ## Systems & Hardware
 
 - **[jtnqr/ssh-ksu](https://github.com/jtnqr/ssh-ksu)** `GPL-3.0` — A self-contained SSH server and Unix command-line environment for rooted Android devices. ([2026-12-13](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-13.md))
+- **[vinizap4/ControlDeck](https://github.com/vinizap4/ControlDeck)** `MIT` — A native macOS application for configuring, calibrating, testing, and monitoring game controllers. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
