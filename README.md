@@ -1,31 +1,27 @@
 # Open Source Daily
 
-Friday, December 18, 2026
+Saturday, December 19, 2026
 
-## Applications & Productivity
+## Infrastructure & DevOps
 
-**[m4salah/herdr-plugin-last](https://github.com/m4salah/herdr-plugin-last)** `MIT`  
-Herdr Plugin Last introduces keyboard-driven navigation between recently visited tabs and workspaces in the Herdr terminal multiplexer. Inspired by tmux, it maintains separate navigation histories for concurrent sessions and automatically skips closed tabs and workspaces. Users can configure keyboard shortcuts to toggle between their current and previous locations. The plugin supports Linux and macOS and preserves navigation history across application restarts.
+**[agn-7/snmp-manager](https://github.com/agn-7/snmp-manager)** `MIT`  
+SNMP Manager collects metrics from SNMP-enabled devices using Python's asyncio event loop. Its JSON-based configuration allows administrators to define monitored devices, object identifiers, polling intervals, connection timeouts, and retry policies. Individual metrics can be enabled or disabled, assigned custom identifiers, and associated with metadata. The collector supports containerized deployment through Docker Compose and installation through PyPI.
 
 ## Software Development
 
-**[vitaliyboyko/seq-intellij-mcp](https://github.com/vitaliyboyko/seq-intellij-mcp)** `MIT`  
-Seq MCP integrates Datalust Seq with JetBrains development environments, enabling developers and connected AI assistants to investigate application logs without leaving the IDE. The plugin supports event filtering, SQL queries, inspection of saved queries and dashboards, and monitoring of incoming events. Query results can be returned as JSON or CSV, while authentication credentials are managed through the IDE's secure credential storage.
+**[kevin-kidd/aicommit](https://github.com/kevin-kidd/aicommit)** `MIT`  
+AI Commit automates the creation of Git commit messages using configurable language models. The tool supports OpenAI, Anthropic, OpenRouter, Groq, and custom OpenAI-compatible endpoints, allowing developers to select their preferred model and provider. It offers a standalone command-line interface, a Visual Studio Code extension, and LazyGit integration. Users can configure generation parameters and request multiple alternative commit messages.
 
-## AI & Machine Learning
+**[peterprototypes/dontpanic](https://github.com/peterprototypes/dontpanic)** `Apache-2.0`  
+Dontpanic provides centralized error reporting for Rust applications by intercepting runtime panics and forwarding error messages to a dedicated backend server. The library integrates with the log and tracing ecosystems and can attach preceding log messages to panic reports, providing additional diagnostic context. Developers can associate reports with specific application versions and deployment environments, helping identify and investigate failures across distributed application instances.
 
-**[tahamajs/NeuralOps](https://github.com/tahamajs/NeuralOps)** `MIT`  
-NeuralOps provides researchers and machine learning engineers with tools for modifying transformer attention mechanisms, compressing model weights, and evaluating computational efficiency. The framework supports knowledge distillation, parameter-efficient fine-tuning, and hardware-specific acceleration through CUDA, Triton, and PyTorch. Its declarative transformation workflows incorporate structural, numerical, behavioral, and empirical validation, with automatic rollback when transformations fail predefined correctness checks.
+**[developerhub01/ApiBolt](https://github.com/developerhub01/ApiBolt)** `MIT`  
+ApiBolt provides a desktop environment for developing and testing REST APIs. Developers can organize requests into collections, configure environment-specific variables, manage authentication, inspect server responses, and revisit previously executed requests. The application generates code snippets for different programming languages and frameworks, supports customizable interface themes, and offers optional password protection for local projects. Built with Electron and React, it uses SQLite for local data storage.
 
-## Systems & Hardware
+## Media & Entertainment
 
-**[vinizap4/ControlDeck](https://github.com/vinizap4/ControlDeck)** `MIT`  
-ControlDeck provides a unified interface for managing game controllers connected to macOS through USB or Bluetooth. The application offers real-time input visualization, button remapping, analog stick calibration, vibration testing, battery monitoring, and performance diagnostics. Users can measure polling rates, identify stick drift, assess input consistency, and configure application-specific controller profiles. The project uses SwiftUI and native Apple frameworks for hardware interaction.
-
-## Data & Storage
-
-**[bootjp/elastickv](https://github.com/bootjp/elastickv)** `AGPL-3.0`  
-Elastickv consolidates multiple storage services into a single distributed platform built around a Raft-replicated key-value engine. It implements subsets of Redis, DynamoDB, S3, and SQS protocols, providing key-value storage, document tables, object storage, and message queues. Additional capabilities include automatic hotspot splitting, shard routing, leader balancing, FUSE filesystem access, and backup operations. The platform supports deployment across private infrastructure, edge environments, and isolated networks.
+**[cainky/midigen](https://github.com/cainky/midigen)** `AGPL-3.0`  
+MidiGen enables programmatic music composition through an API based on musical concepts rather than low-level MIDI events. The library supports 14 scale types, 27 chord types, Roman numeral chord progressions, algorithmic melody generation, arpeggios, and percussion programming. Developers can construct multi-track arrangements with distinct instruments and song sections while retaining direct control over MIDI messages, timing, and channels.
 
 ---
 

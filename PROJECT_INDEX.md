@@ -40,12 +40,14 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 
 - **[meoyawn/spaniel](https://github.com/meoyawn/spaniel)** `MIT` — A lightweight OpenTelemetry tracing backend for rapid debugging and deterministic end-to-end testing. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[krivahtoo/stamon](https://github.com/krivahtoo/stamon)** `MIT` — A lightweight self-hosted monitoring platform for service availability, uptime tracking, and public status pages. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
+- **[agn-7/snmp-manager](https://github.com/agn-7/snmp-manager)** `MIT` — An asynchronous SNMP collector for gathering metrics from network devices and infrastructure. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 
 ## Media & Entertainment
 
 - **[amirrezam75/skullking](https://github.com/amirrezam75/skullking)** `MIT` — An online multiplayer adaptation of the pirate-themed Skull King card game. ([2026-12-08](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-08.md))
 - **[revolover00/Listen2song](https://github.com/revolover00/Listen2song)** `MIT` — A web-based music player with automatic lyrics retrieval and synchronized karaoke captions. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[bolonio/thea11ygame](https://github.com/bolonio/thea11ygame)** `MIT` — An accessible text-based detective game designed primarily for players using screen readers. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
+- **[cainky/midigen](https://github.com/cainky/midigen)** `AGPL-3.0` — A Python library for generating and manipulating MIDI compositions using music theory. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 
 ## Networking & Communication
 
@@ -91,6 +93,9 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[jshwi/constcheck](https://github.com/jshwi/constcheck)** `MIT` — A Python static analysis tool for identifying repeated string literals that could become constants. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[crovitche-1623/swiss-geo-bundle](https://github.com/crovitche-1623/swiss-geo-bundle)** `GPL-3.0` — A Symfony bundle for integrating Swiss and Liechtenstein building addresses into PHP applications. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[vitaliyboyko/seq-intellij-mcp](https://github.com/vitaliyboyko/seq-intellij-mcp)** `MIT` — A JetBrains IDE plugin for structured log analysis and AI-assisted debugging through MCP. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
+- **[developerhub01/ApiBolt](https://github.com/developerhub01/ApiBolt)** `MIT` — A cross-platform desktop REST API client for testing, debugging, and managing API requests. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
+- **[kevin-kidd/aicommit](https://github.com/kevin-kidd/aicommit)** `MIT` — An AI-powered Git commit message generator with multiple model providers and editor integrations. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
+- **[peterprototypes/dontpanic](https://github.com/peterprototypes/dontpanic)** `Apache-2.0` — A Rust library for capturing application panics and transmitting error reports to a backend server. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 
 ## Systems & Hardware
 
