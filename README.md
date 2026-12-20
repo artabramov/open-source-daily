@@ -1,27 +1,31 @@
 # Open Source Daily
 
-Saturday, December 19, 2026
+Sunday, December 20, 2026
+
+## Applications & Productivity
+
+**[micode-ai/accounting-ai-agent](https://github.com/micode-ai/accounting-ai-agent)** `MIT`  
+Accounting AI Agent automates bookkeeping and financial administration for Polish small and medium-sized businesses through a LangGraph-based agent architecture. The application integrates with wFirma accounting software, Poland's national electronic invoicing system (KSeF), and the e-Doręczenia electronic correspondence service. It combines accounting operations with statutory tax deadline tracking and proactive reminders, providing access through a web interface, Telegram bot, and voice conversations.
 
 ## Infrastructure & DevOps
 
-**[agn-7/snmp-manager](https://github.com/agn-7/snmp-manager)** `MIT`  
-SNMP Manager collects metrics from SNMP-enabled devices using Python's asyncio event loop. Its JSON-based configuration allows administrators to define monitored devices, object identifiers, polling intervals, connection timeouts, and retry policies. Individual metrics can be enabled or disabled, assigned custom identifiers, and associated with metadata. The collector supports containerized deployment through Docker Compose and installation through PyPI.
+**[lmangani/aggressio](https://github.com/lmangani/aggressio)** `MIT`  
+Aggress-IO distributes incoming HTTP queries across multiple backend APIs and aggregates their results into a single response. Designed primarily for distributed time-series and observability infrastructure, the proxy has been tested with InfluxDB, ClickHouse, and Loki. It provides three response aggregation modes and configurable backend endpoints through environment variables. The service can be deployed using npm, Docker, or the PM2 process manager.
 
-## Software Development
+## AI & Machine Learning
 
-**[kevin-kidd/aicommit](https://github.com/kevin-kidd/aicommit)** `MIT`  
-AI Commit automates the creation of Git commit messages using configurable language models. The tool supports OpenAI, Anthropic, OpenRouter, Groq, and custom OpenAI-compatible endpoints, allowing developers to select their preferred model and provider. It offers a standalone command-line interface, a Visual Studio Code extension, and LazyGit integration. Users can configure generation parameters and request multiple alternative commit messages.
+**[kornkutan/groq4j](https://github.com/kornkutan/groq4j)** `MIT`  
+Groq4j provides a Java interface for integrating GroqCloud services into backend applications without external runtime dependencies. The library supports conversational AI, audio transcription, translation, speech synthesis, and model discovery. Developers can construct requests through a fluent builder interface and configure model-specific generation parameters. Additional capabilities include file management and batch processing for supported GroqCloud subscription plans.
 
-**[peterprototypes/dontpanic](https://github.com/peterprototypes/dontpanic)** `Apache-2.0`  
-Dontpanic provides centralized error reporting for Rust applications by intercepting runtime panics and forwarding error messages to a dedicated backend server. The library integrates with the log and tracing ecosystems and can attach preceding log messages to panic reports, providing additional diagnostic context. Developers can associate reports with specific application versions and deployment environments, helping identify and investigate failures across distributed application instances.
+## Science & Education
 
-**[developerhub01/ApiBolt](https://github.com/developerhub01/ApiBolt)** `MIT`  
-ApiBolt provides a desktop environment for developing and testing REST APIs. Developers can organize requests into collections, configure environment-specific variables, manage authentication, inspect server responses, and revisit previously executed requests. The application generates code snippets for different programming languages and frameworks, supports customizable interface themes, and offers optional password protection for local projects. Built with Electron and React, it uses SQLite for local data storage.
+**[simulkade/PhreeqcMatlab](https://github.com/simulkade/PhreeqcMatlab)** `MIT`  
+PhreeqcMatlab integrates PhreeqcRM and IPhreeqc geochemical simulation libraries into MATLAB. It provides an object-oriented interface for modeling aqueous solutions, mineral phases, gas equilibria, surface reactions, and chemical kinetics. The toolkit supports sensitivity analysis, batch calculations, and multidimensional reactive transport simulations. Researchers can construct geochemical models programmatically, retrieve structured simulation results, and integrate chemical calculations into numerical modeling workflows.
 
-## Media & Entertainment
+## Data & Storage
 
-**[cainky/midigen](https://github.com/cainky/midigen)** `AGPL-3.0`  
-MidiGen enables programmatic music composition through an API based on musical concepts rather than low-level MIDI events. The library supports 14 scale types, 27 chord types, Roman numeral chord progressions, algorithmic melody generation, arpeggios, and percussion programming. Developers can construct multi-track arrangements with distinct instruments and song sections while retaining direct control over MIDI messages, timing, and channels.
+**[mojtaba-afraz/doxor.js](https://github.com/mojtaba-afraz/doxor.js)** `MIT`  
+Doxor.js simplifies persistent browser storage through a declarative TypeScript interface to IndexedDB. The library provides typed collections, indexed queries, atomic transactions, batch operations, automatic schema upgrades, and versioned data migrations. It handles concurrent database access across browser tabs and prevents outdated application instances from modifying upgraded databases. Its compact, dependency-free implementation is particularly suitable for offline-first web applications requiring structured local data storage.
 
 ---
 

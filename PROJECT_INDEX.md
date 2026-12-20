@@ -10,6 +10,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[alexandresanlim/mempool-mcp-server](https://github.com/alexandresanlim/mempool-mcp-server)** `MIT` — An MCP server connecting AI assistants to public and self-hosted Bitcoin data sources. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[cjus/solrac](https://github.com/cjus/solrac)** `MIT` — A self-hosted personal AI agent with configurable language models and voice interaction. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[tahamajs/NeuralOps](https://github.com/tahamajs/NeuralOps)** `MIT` — A framework for neural network optimization, model compression, and hardware-aware performance benchmarking. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
+- **[kornkutan/groq4j](https://github.com/kornkutan/groq4j)** `MIT` — A lightweight Java client library for integrating GroqCloud AI services into server-side applications. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 
 ## Applications & Productivity
 
@@ -27,6 +28,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[doctorlai/VideoDownloadHelper](https://github.com/doctorlai/VideoDownloadHelper)** `MIT` — A browser extension for detecting and downloading video, audio, and image files. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 - **[raghuramsirigiri/raghuram-skills](https://github.com/raghuramsirigiri/raghuram-skills)** `MIT` — An AI-assisted toolkit for creating dashboards, reports, presentations, and analytical content. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[m4salah/herdr-plugin-last](https://github.com/m4salah/herdr-plugin-last)** `MIT` — A Herdr plugin providing tmux-style navigation between recently visited tabs and workspaces. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
+- **[micode-ai/accounting-ai-agent](https://github.com/micode-ai/accounting-ai-agent)** `MIT` — An AI-powered accounting assistant for Polish businesses with electronic invoicing and tax deadline management. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 
 ## Data & Storage
 
@@ -35,12 +37,14 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[tigawanna/kenya_wards_geojson_data](https://github.com/tigawanna/kenya_wards_geojson_data)** `MIT` — A geospatial data processing toolkit for importing Kenya's administrative boundaries into spatial databases. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[yanlinlin82/tsv](https://github.com/yanlinlin82/tsv)** `MIT` — A lightweight command-line toolkit for manipulating tabular data, inspired by R's dplyr package. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[bootjp/elastickv](https://github.com/bootjp/elastickv)** `AGPL-3.0` — A self-hosted distributed storage engine supporting Redis, DynamoDB, S3, and SQS APIs. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
+- **[mojtaba-afraz/doxor.js](https://github.com/mojtaba-afraz/doxor.js)** `MIT` — A lightweight, type-safe IndexedDB wrapper for browser-based data storage without external dependencies. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 
 ## Infrastructure & DevOps
 
 - **[meoyawn/spaniel](https://github.com/meoyawn/spaniel)** `MIT` — A lightweight OpenTelemetry tracing backend for rapid debugging and deterministic end-to-end testing. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[krivahtoo/stamon](https://github.com/krivahtoo/stamon)** `MIT` — A lightweight self-hosted monitoring platform for service availability, uptime tracking, and public status pages. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[agn-7/snmp-manager](https://github.com/agn-7/snmp-manager)** `MIT` — An asynchronous SNMP collector for gathering metrics from network devices and infrastructure. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
+- **[lmangani/aggressio](https://github.com/lmangani/aggressio)** `MIT` — An HTTP proxy for distributed querying and response aggregation across multiple JSON APIs. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 
 ## Media & Entertainment
 
@@ -60,6 +64,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 ## Science & Education
 
 - **[lianeheidemann/rpg-esim-python](https://github.com/lianeheidemann/rpg-esim-python)** `MIT` — A pure-Python event camera simulator based on the original ESIM event-generation model. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
+- **[simulkade/PhreeqcMatlab](https://github.com/simulkade/PhreeqcMatlab)** `MIT` — A MATLAB toolkit for geochemical modeling and reactive transport simulations using PHREEQC. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 
 ## Security & Privacy
 
