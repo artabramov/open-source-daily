@@ -11,6 +11,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[cjus/solrac](https://github.com/cjus/solrac)** `MIT` — A self-hosted personal AI agent with configurable language models and voice interaction. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[tahamajs/NeuralOps](https://github.com/tahamajs/NeuralOps)** `MIT` — A framework for neural network optimization, model compression, and hardware-aware performance benchmarking. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 - **[kornkutan/groq4j](https://github.com/kornkutan/groq4j)** `MIT` — A lightweight Java client library for integrating GroqCloud AI services into server-side applications. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
+- **[nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl)** `MIT` — An MCP server connecting AI assistants to biomedical literature, drug information, and clinical trials. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 
 ## Applications & Productivity
 
@@ -29,6 +30,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[raghuramsirigiri/raghuram-skills](https://github.com/raghuramsirigiri/raghuram-skills)** `MIT` — An AI-assisted toolkit for creating dashboards, reports, presentations, and analytical content. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[m4salah/herdr-plugin-last](https://github.com/m4salah/herdr-plugin-last)** `MIT` — A Herdr plugin providing tmux-style navigation between recently visited tabs and workspaces. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 - **[micode-ai/accounting-ai-agent](https://github.com/micode-ai/accounting-ai-agent)** `MIT` — An AI-powered accounting assistant for Polish businesses with electronic invoicing and tax deadline management. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
+- **[rdegges/redline](https://github.com/rdegges/redline)** `MIT` — An AI-powered website content auditing tool for brand consistency and generative engine optimization. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 
 ## Data & Storage
 
@@ -52,6 +54,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[revolover00/Listen2song](https://github.com/revolover00/Listen2song)** `MIT` — A web-based music player with automatic lyrics retrieval and synchronized karaoke captions. ([2026-12-10](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-10.md))
 - **[bolonio/thea11ygame](https://github.com/bolonio/thea11ygame)** `MIT` — An accessible text-based detective game designed primarily for players using screen readers. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[cainky/midigen](https://github.com/cainky/midigen)** `AGPL-3.0` — A Python library for generating and manipulating MIDI compositions using music theory. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
+- **[ernyoke/DelaunayImage](https://github.com/ernyoke/DelaunayImage)** `MIT` — A command-line tool for generating artistic bitmap and vector images using Delaunay triangulation. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 
 ## Networking & Communication
 
@@ -101,6 +104,8 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[developerhub01/ApiBolt](https://github.com/developerhub01/ApiBolt)** `MIT` — A cross-platform desktop REST API client for testing, debugging, and managing API requests. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 - **[kevin-kidd/aicommit](https://github.com/kevin-kidd/aicommit)** `MIT` — An AI-powered Git commit message generator with multiple model providers and editor integrations. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 - **[peterprototypes/dontpanic](https://github.com/peterprototypes/dontpanic)** `Apache-2.0` — A Rust library for capturing application panics and transmitting error reports to a backend server. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
+- **[merlimejia/Abstracto](https://github.com/merlimejia/Abstracto)** `MIT` — A modular Vulkan renderer with reusable abstractions for graphics programming and engine development. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
+- **[santhoshtr/sfst](https://github.com/santhoshtr/sfst)** `GPL-2.0` — A finite-state transducer toolkit for computational morphology and natural language processing. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 
 ## Systems & Hardware
 
