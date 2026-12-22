@@ -12,6 +12,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[tahamajs/NeuralOps](https://github.com/tahamajs/NeuralOps)** `MIT` — A framework for neural network optimization, model compression, and hardware-aware performance benchmarking. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 - **[kornkutan/groq4j](https://github.com/kornkutan/groq4j)** `MIT` — A lightweight Java client library for integrating GroqCloud AI services into server-side applications. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 - **[nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl)** `MIT` — An MCP server connecting AI assistants to biomedical literature, drug information, and clinical trials. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
+- **[trieu/resynap](https://github.com/trieu/resynap)** `Apache-2.0` — An AI-powered customer intelligence framework for building personalized recommendations and context-aware chatbots. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 
 ## Applications & Productivity
 
@@ -68,6 +69,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 
 - **[lianeheidemann/rpg-esim-python](https://github.com/lianeheidemann/rpg-esim-python)** `MIT` — A pure-Python event camera simulator based on the original ESIM event-generation model. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 - **[simulkade/PhreeqcMatlab](https://github.com/simulkade/PhreeqcMatlab)** `MIT` — A MATLAB toolkit for geochemical modeling and reactive transport simulations using PHREEQC. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
+- **[mwt/inteq](https://github.com/mwt/inteq)** `MIT` — A Python library for numerically solving Volterra and Fredholm integral equations. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 
 ## Security & Privacy
 
@@ -75,6 +77,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[k2/EhTrace](https://github.com/k2/EhTrace)** `AGPL-3.0` — A Windows binary instrumentation framework for execution tracing, coverage analysis, and security research. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 - **[kidager/dmarcaid](https://github.com/kidager/dmarcaid)** `Unlicense` — A command-line tool for analyzing email authentication and transport security reports. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[eason-dev/csp-kit](https://github.com/eason-dev/csp-kit)** `MIT` — A TypeScript toolkit for generating Content Security Policies with predefined web service configurations. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
+- **[zbalkan/rulevis](https://github.com/zbalkan/rulevis)** `MIT` — An interactive visualization and dependency analysis tool for Wazuh security detection rules. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 
 ## Software Development
 
@@ -106,6 +109,8 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[peterprototypes/dontpanic](https://github.com/peterprototypes/dontpanic)** `Apache-2.0` — A Rust library for capturing application panics and transmitting error reports to a backend server. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 - **[merlimejia/Abstracto](https://github.com/merlimejia/Abstracto)** `MIT` — A modular Vulkan renderer with reusable abstractions for graphics programming and engine development. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 - **[santhoshtr/sfst](https://github.com/santhoshtr/sfst)** `GPL-2.0` — A finite-state transducer toolkit for computational morphology and natural language processing. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
+- **[juliolmuller/vba-outlook](https://github.com/juliolmuller/vba-outlook)** `MIT` — A VBA library for automating Outlook email workflows within Microsoft Office applications. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
+- **[ziden/Lisergy-RTS](https://github.com/ziden/Lisergy-RTS)** `Apache-2.0` — A modular .NET game engine for massively multiplayer real-time strategy games with Unity integration. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 
 ## Systems & Hardware
 
