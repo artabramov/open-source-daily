@@ -1,29 +1,31 @@
 # Open Source Daily
 
-Tuesday, December 22, 2026
+Wednesday, December 23, 2026
 
-## AI & Machine Learning
+## Data & Storage
 
-**[trieu/resynap](https://github.com/trieu/resynap)** `Apache-2.0`  
-ReSynap provides a framework for building customer intelligence applications using semantic search and generative AI. Its architecture combines customer profiles, behavioral information, product catalogs, and content metadata to generate personalized recommendations. The framework exposes REST APIs for managing customer data and retrieving relevant products and content. It also includes chatbot components designed to support personalized customer interactions.
+**[dasunnimantha/tablio](https://github.com/dasunnimantha/tablio)** `MIT`  
+Tablio provides a unified desktop interface for managing relational and distributed databases, including PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, CockroachDB, TiDB, and Cassandra/ScyllaDB. The application combines interactive data editing, SQL query execution, schema management, and server performance monitoring. Additional capabilities include entity-relationship diagrams, query result visualization, data import and export, database backup and restoration, and secure connections through SSH tunnels.
+
+## Media & Entertainment
+
+**[rajephon/YKSConverter](https://github.com/rajephon/YKSConverter)** `BSD-2-Clause`  
+YKSConverter converts musical compositions written in the Music Macro Language (MML) used by the Mabinogi online game into standard MIDI files. Available in both C++ and Rust, the converter supports multi-track arrangements, tempo adjustments, octave changes, and note duration modifiers. It provides command-line tools and a Rust library for integration into other applications, allowing users to reuse game-specific musical compositions in conventional music production software.
+
+## Infrastructure & DevOps
+
+**[oalders/is](https://github.com/oalders/is)** `Apache-2.0`  
+The is utility provides a consistent command-line interface for inspecting operating systems, executable versions, environment variables, file modification times, and user privileges. It supports conditional comparisons, regular expressions, and standardized exit codes, enabling developers to simplify shell scripts and environment-dependent automation. Additional capabilities include hardware status inspection and structured diagnostic reports suitable for integration into continuous integration workflows.
+
+## Applications & Productivity
+
+**[muneerali199/Draftdeckai](https://github.com/muneerali199/Draftdeckai)** `MIT`  
+DraftDeckAI combines several document creation tools within a unified web application. Users can generate resumes, presentations, professional correspondence, and technical diagrams from natural language descriptions. The platform includes customizable templates, resume compatibility checks for applicant tracking systems, LinkedIn profile importing, and Mermaid-based diagram generation. Documents can be exported in various formats, while Docker Compose configuration supports self-hosted deployment.
 
 ## Software Development
 
-**[juliolmuller/vba-outlook](https://github.com/juliolmuller/vba-outlook)** `MIT`  
-VBA Outlook provides reusable functions for integrating email automation into Microsoft Office applications. Developers can compose and send messages, manage recipients and attachments, retrieve existing email signatures, and control Outlook's connection status. The library also converts Excel spreadsheet ranges into formatted HTML for inclusion in email messages, supporting automated reporting, personalized correspondence, and batch email generation.
-
-**[ziden/Lisergy-RTS](https://github.com/ziden/Lisergy-RTS)** `Apache-2.0`  
-Lisergy RTS provides a modular framework for developing massively multiplayer real-time strategy games using C# and .NET. Its entity-component architecture supports combat, resource gathering, building management, procedural dungeons, and chunk-based world maps. The framework includes specialized server modules and a client SDK for Unity integration. Network synchronization, delta compression, client-side prediction, and local server execution support both online and offline gameplay.
-
-## Security & Privacy
-
-**[zbalkan/rulevis](https://github.com/zbalkan/rulevis)** `MIT`  
-RuleVis helps security engineers and SOC analysts explore complex Wazuh rulesets through an interactive graph interface. The application parses XML rule definitions, maps dependencies, identifies circular relationships, and highlights potentially problematic rule structures. Users can examine individual detection conditions, trace dependency chains, and assess the potential impact of rule modifications. A rule identifier heatmap assists administrators in organizing custom detection rules.
-
-## Science & Education
-
-**[mwt/inteq](https://github.com/mwt/inteq)** `MIT`  
-Inteq provides numerical methods for approximating solutions to Volterra and Fredholm integral equations of the first kind. The library implements algorithms described in published mathematical research, offering dedicated Python functions for both equation types. It provides researchers and engineers with reusable computational tools for solving integral equations arising in scientific modeling and inverse problems without implementing numerical algorithms from scratch.
+**[hebertialmeida/MarkdownSyntax](https://github.com/hebertialmeida/MarkdownSyntax)** `MIT`  
+MarkdownSyntax provides a Swift interface for parsing GitHub Flavored Markdown into normalized abstract syntax trees conforming to the mdast specification. The library preserves source positions, supports custom syntax extensions, and enables developers to implement document processing and syntax highlighting. It also supports rendering documents into HTML, XML, LaTeX, Unix manual pages, and plain text.
 
 ---
 

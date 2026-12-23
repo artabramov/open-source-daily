@@ -32,6 +32,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[m4salah/herdr-plugin-last](https://github.com/m4salah/herdr-plugin-last)** `MIT` — A Herdr plugin providing tmux-style navigation between recently visited tabs and workspaces. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 - **[micode-ai/accounting-ai-agent](https://github.com/micode-ai/accounting-ai-agent)** `MIT` — An AI-powered accounting assistant for Polish businesses with electronic invoicing and tax deadline management. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 - **[rdegges/redline](https://github.com/rdegges/redline)** `MIT` — An AI-powered website content auditing tool for brand consistency and generative engine optimization. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
+- **[muneerali199/Draftdeckai](https://github.com/muneerali199/Draftdeckai)** `MIT` — An AI-powered document creation platform for generating resumes, presentations, letters, and diagrams. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
 
 ## Data & Storage
 
@@ -41,6 +42,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[yanlinlin82/tsv](https://github.com/yanlinlin82/tsv)** `MIT` — A lightweight command-line toolkit for manipulating tabular data, inspired by R's dplyr package. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[bootjp/elastickv](https://github.com/bootjp/elastickv)** `AGPL-3.0` — A self-hosted distributed storage engine supporting Redis, DynamoDB, S3, and SQS APIs. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 - **[mojtaba-afraz/doxor.js](https://github.com/mojtaba-afraz/doxor.js)** `MIT` — A lightweight, type-safe IndexedDB wrapper for browser-based data storage without external dependencies. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
+- **[dasunnimantha/tablio](https://github.com/dasunnimantha/tablio)** `MIT` — A cross-platform desktop database client with integrated querying, administration, and data visualization tools. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
 
 ## Infrastructure & DevOps
 
@@ -48,6 +50,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[krivahtoo/stamon](https://github.com/krivahtoo/stamon)** `MIT` — A lightweight self-hosted monitoring platform for service availability, uptime tracking, and public status pages. ([2026-12-15](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-15.md))
 - **[agn-7/snmp-manager](https://github.com/agn-7/snmp-manager)** `MIT` — An asynchronous SNMP collector for gathering metrics from network devices and infrastructure. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 - **[lmangani/aggressio](https://github.com/lmangani/aggressio)** `MIT` — An HTTP proxy for distributed querying and response aggregation across multiple JSON APIs. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
+- **[oalders/is](https://github.com/oalders/is)** `Apache-2.0` — A command-line utility for inspecting system environments and simplifying conditional shell scripting. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
 
 ## Media & Entertainment
 
@@ -56,6 +59,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[bolonio/thea11ygame](https://github.com/bolonio/thea11ygame)** `MIT` — An accessible text-based detective game designed primarily for players using screen readers. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[cainky/midigen](https://github.com/cainky/midigen)** `AGPL-3.0` — A Python library for generating and manipulating MIDI compositions using music theory. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 - **[ernyoke/DelaunayImage](https://github.com/ernyoke/DelaunayImage)** `MIT` — A command-line tool for generating artistic bitmap and vector images using Delaunay triangulation. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
+- **[rajephon/YKSConverter](https://github.com/rajephon/YKSConverter)** `BSD-2-Clause` — A cross-platform converter for transforming Mabinogi Music Macro Language compositions into MIDI files. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
 
 ## Networking & Communication
 
@@ -111,6 +115,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[santhoshtr/sfst](https://github.com/santhoshtr/sfst)** `GPL-2.0` — A finite-state transducer toolkit for computational morphology and natural language processing. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 - **[juliolmuller/vba-outlook](https://github.com/juliolmuller/vba-outlook)** `MIT` — A VBA library for automating Outlook email workflows within Microsoft Office applications. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 - **[ziden/Lisergy-RTS](https://github.com/ziden/Lisergy-RTS)** `Apache-2.0` — A modular .NET game engine for massively multiplayer real-time strategy games with Unity integration. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
+- **[hebertialmeida/MarkdownSyntax](https://github.com/hebertialmeida/MarkdownSyntax)** `MIT` — A type-safe Swift library for parsing, extending, and rendering Markdown documents. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
 
 ## Systems & Hardware
 
