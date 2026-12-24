@@ -1,31 +1,27 @@
 # Open Source Daily
 
-Wednesday, December 23, 2026
-
-## Data & Storage
-
-**[dasunnimantha/tablio](https://github.com/dasunnimantha/tablio)** `MIT`  
-Tablio provides a unified desktop interface for managing relational and distributed databases, including PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, CockroachDB, TiDB, and Cassandra/ScyllaDB. The application combines interactive data editing, SQL query execution, schema management, and server performance monitoring. Additional capabilities include entity-relationship diagrams, query result visualization, data import and export, database backup and restoration, and secure connections through SSH tunnels.
-
-## Media & Entertainment
-
-**[rajephon/YKSConverter](https://github.com/rajephon/YKSConverter)** `BSD-2-Clause`  
-YKSConverter converts musical compositions written in the Music Macro Language (MML) used by the Mabinogi online game into standard MIDI files. Available in both C++ and Rust, the converter supports multi-track arrangements, tempo adjustments, octave changes, and note duration modifiers. It provides command-line tools and a Rust library for integration into other applications, allowing users to reuse game-specific musical compositions in conventional music production software.
-
-## Infrastructure & DevOps
-
-**[oalders/is](https://github.com/oalders/is)** `Apache-2.0`  
-The is utility provides a consistent command-line interface for inspecting operating systems, executable versions, environment variables, file modification times, and user privileges. It supports conditional comparisons, regular expressions, and standardized exit codes, enabling developers to simplify shell scripts and environment-dependent automation. Additional capabilities include hardware status inspection and structured diagnostic reports suitable for integration into continuous integration workflows.
-
-## Applications & Productivity
-
-**[muneerali199/Draftdeckai](https://github.com/muneerali199/Draftdeckai)** `MIT`  
-DraftDeckAI combines several document creation tools within a unified web application. Users can generate resumes, presentations, professional correspondence, and technical diagrams from natural language descriptions. The platform includes customizable templates, resume compatibility checks for applicant tracking systems, LinkedIn profile importing, and Mermaid-based diagram generation. Documents can be exported in various formats, while Docker Compose configuration supports self-hosted deployment.
+Thursday, December 24, 2026
 
 ## Software Development
 
-**[hebertialmeida/MarkdownSyntax](https://github.com/hebertialmeida/MarkdownSyntax)** `MIT`  
-MarkdownSyntax provides a Swift interface for parsing GitHub Flavored Markdown into normalized abstract syntax trees conforming to the mdast specification. The library preserves source positions, supports custom syntax extensions, and enables developers to implement document processing and syntax highlighting. It also supports rendering documents into HTML, XML, LaTeX, Unix manual pages, and plain text.
+**[hussseinkizz/regist](https://github.com/hussseinkizz/regist)** `MIT`  
+Regist is a lightweight TypeScript library that simplifies string validation and transformation through a chainable API. It provides built-in methods for validating email addresses, URLs, phone numbers, and passwords, along with utilities for text extraction, formatting, and manipulation. The library supports lazy evaluation, reusable operation chains, custom validation rules, and seamless switching between validation and transformation without runtime dependencies.
+
+**[xrddev/greekpp-compiler](https://github.com/xrddev/greekpp-compiler)** `MIT`  
+greekpp-compiler implements a complete compilation pipeline for greek++, an imperative programming language featuring Greek keywords. Written in Java without parser generators, it handles tokenization, recursive-descent parsing, semantic validation, intermediate code generation, and translation into RISC-V assembly. The language supports nested functions, procedures, recursion, loops, conditional statements, and parameter passing by value or reference. Generated assembly can be executed in simulators such as Ripes.
+
+**[fuatkeles/uiquarter](https://github.com/fuatkeles/uiquarter)** `MIT`  
+UIQuarter is a TypeScript-based command-line tool for analyzing the structure and architecture of frontend codebases. It identifies component relationships, dependencies, styling patterns, accessibility issues, and architectural inconsistencies across ten frameworks, including React, Vue, Angular, and Svelte. The tool also provides incremental analysis, configurable linting rules, architectural drift detection, CI/CD integration, context files for AI coding assistants, and an MCP server for interactive queries.
+
+## AI & Machine Learning
+
+**[khaledsmq/greplm](https://github.com/khaledsmq/greplm)** `MIT`  
+greplm is a Rust-based tool designed to reduce token consumption when AI coding agents explore large codebases. It maintains an incremental local index and provides content search, symbol lookup, call graph analysis, structural search, and Git history queries across 14 programming languages. Available as a CLI and MCP server, it integrates with popular AI coding assistants, delivering relevant code fragments without requiring agents to read entire files.
+
+## Data & Storage
+
+**[marcarl/sfs-md](https://github.com/marcarl/sfs-md)** `CC0-1.0`  
+sfs-md provides a machine-readable collection of Swedish legislation alongside Python scripts for retrieving and converting legal documents from official government data sources. It supports HTML and JSON conversion, structured YAML metadata, document organization by publication year, and incremental retrieval of updated legislation. The resulting Markdown files can be used for linguistic analysis, legal research, document indexing, and integration with knowledge management systems.
 
 ---
 

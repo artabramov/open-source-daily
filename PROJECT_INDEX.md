@@ -13,6 +13,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[kornkutan/groq4j](https://github.com/kornkutan/groq4j)** `MIT` — A lightweight Java client library for integrating GroqCloud AI services into server-side applications. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 - **[nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl)** `MIT` — An MCP server connecting AI assistants to biomedical literature, drug information, and clinical trials. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 - **[trieu/resynap](https://github.com/trieu/resynap)** `Apache-2.0` — An AI-powered customer intelligence framework for building personalized recommendations and context-aware chatbots. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
+- **[khaledsmq/greplm](https://github.com/khaledsmq/greplm)** `MIT` — Fast, offline code search and analysis for AI coding agents. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
 
 ## Applications & Productivity
 
@@ -43,6 +44,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[bootjp/elastickv](https://github.com/bootjp/elastickv)** `AGPL-3.0` — A self-hosted distributed storage engine supporting Redis, DynamoDB, S3, and SQS APIs. ([2026-12-18](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-18.md))
 - **[mojtaba-afraz/doxor.js](https://github.com/mojtaba-afraz/doxor.js)** `MIT` — A lightweight, type-safe IndexedDB wrapper for browser-based data storage without external dependencies. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 - **[dasunnimantha/tablio](https://github.com/dasunnimantha/tablio)** `MIT` — A cross-platform desktop database client with integrated querying, administration, and data visualization tools. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
+- **[marcarl/sfs-md](https://github.com/marcarl/sfs-md)** `CC0-1.0` — A collection of Swedish legislation converted into Markdown format. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
 
 ## Infrastructure & DevOps
 
@@ -116,6 +118,9 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[juliolmuller/vba-outlook](https://github.com/juliolmuller/vba-outlook)** `MIT` — A VBA library for automating Outlook email workflows within Microsoft Office applications. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 - **[ziden/Lisergy-RTS](https://github.com/ziden/Lisergy-RTS)** `Apache-2.0` — A modular .NET game engine for massively multiplayer real-time strategy games with Unity integration. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 - **[hebertialmeida/MarkdownSyntax](https://github.com/hebertialmeida/MarkdownSyntax)** `MIT` — A type-safe Swift library for parsing, extending, and rendering Markdown documents. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
+- **[fuatkeles/uiquarter](https://github.com/fuatkeles/uiquarter)** `MIT` — A static analysis CLI for UI codebases with AI context generation. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
+- **[hussseinkizz/regist](https://github.com/hussseinkizz/regist)** `MIT` — A declarative, human-readable alternative to traditional regular expression syntax. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
+- **[xrddev/greekpp-compiler](https://github.com/xrddev/greekpp-compiler)** `MIT` — A hand-written compiler for a Greek-keyword programming language targeting RISC-V. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
 
 ## Systems & Hardware
 
