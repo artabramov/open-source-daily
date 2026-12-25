@@ -14,6 +14,8 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl)** `MIT` — An MCP server connecting AI assistants to biomedical literature, drug information, and clinical trials. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 - **[trieu/resynap](https://github.com/trieu/resynap)** `Apache-2.0` — An AI-powered customer intelligence framework for building personalized recommendations and context-aware chatbots. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 - **[khaledsmq/greplm](https://github.com/khaledsmq/greplm)** `MIT` — Fast, offline code search and analysis for AI coding agents. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
+- **[mdgrey33/memnyx](https://github.com/mdgrey33/memnyx)** `Apache-2.0` — Persistent memory and session management framework for Claude Code. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
+- **[simulacre7/aethrion](https://github.com/simulacre7/aethrion)** `MIT` — A deterministic simulation engine for AI-powered role-playing and interactive storytelling. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
 
 ## Applications & Productivity
 
@@ -76,6 +78,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[lianeheidemann/rpg-esim-python](https://github.com/lianeheidemann/rpg-esim-python)** `MIT` — A pure-Python event camera simulator based on the original ESIM event-generation model. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 - **[simulkade/PhreeqcMatlab](https://github.com/simulkade/PhreeqcMatlab)** `MIT` — A MATLAB toolkit for geochemical modeling and reactive transport simulations using PHREEQC. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 - **[mwt/inteq](https://github.com/mwt/inteq)** `MIT` — A Python library for numerically solving Volterra and Fredholm integral equations. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
+- **[lan496/hsnf](https://github.com/lan496/hsnf)** `MIT` — Python library for computing Hermite and Smith normal forms with transformation matrices. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
 
 ## Security & Privacy
 
@@ -121,6 +124,8 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[fuatkeles/uiquarter](https://github.com/fuatkeles/uiquarter)** `MIT` — A static analysis CLI for UI codebases with AI context generation. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
 - **[hussseinkizz/regist](https://github.com/hussseinkizz/regist)** `MIT` — A declarative, human-readable alternative to traditional regular expression syntax. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
 - **[xrddev/greekpp-compiler](https://github.com/xrddev/greekpp-compiler)** `MIT` — A hand-written compiler for a Greek-keyword programming language targeting RISC-V. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
+- **[marco-souza/rest.nvim](https://github.com/marco-souza/rest.nvim)** `MIT` — A Postman-inspired HTTP client for Neovim. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
+- **[silviolleite/loafer-awsx](https://github.com/silviolleite/loafer-awsx)** `MIT` — A Go library for type-safe AWS SQS and SNS message processing. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
 
 ## Systems & Hardware
 

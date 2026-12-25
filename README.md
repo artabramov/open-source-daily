@@ -1,27 +1,27 @@
 # Open Source Daily
 
-Thursday, December 24, 2026
-
-## Software Development
-
-**[hussseinkizz/regist](https://github.com/hussseinkizz/regist)** `MIT`  
-Regist is a lightweight TypeScript library that simplifies string validation and transformation through a chainable API. It provides built-in methods for validating email addresses, URLs, phone numbers, and passwords, along with utilities for text extraction, formatting, and manipulation. The library supports lazy evaluation, reusable operation chains, custom validation rules, and seamless switching between validation and transformation without runtime dependencies.
-
-**[xrddev/greekpp-compiler](https://github.com/xrddev/greekpp-compiler)** `MIT`  
-greekpp-compiler implements a complete compilation pipeline for greek++, an imperative programming language featuring Greek keywords. Written in Java without parser generators, it handles tokenization, recursive-descent parsing, semantic validation, intermediate code generation, and translation into RISC-V assembly. The language supports nested functions, procedures, recursion, loops, conditional statements, and parameter passing by value or reference. Generated assembly can be executed in simulators such as Ripes.
-
-**[fuatkeles/uiquarter](https://github.com/fuatkeles/uiquarter)** `MIT`  
-UIQuarter is a TypeScript-based command-line tool for analyzing the structure and architecture of frontend codebases. It identifies component relationships, dependencies, styling patterns, accessibility issues, and architectural inconsistencies across ten frameworks, including React, Vue, Angular, and Svelte. The tool also provides incremental analysis, configurable linting rules, architectural drift detection, CI/CD integration, context files for AI coding assistants, and an MCP server for interactive queries.
+Friday, December 25, 2026
 
 ## AI & Machine Learning
 
-**[khaledsmq/greplm](https://github.com/khaledsmq/greplm)** `MIT`  
-greplm is a Rust-based tool designed to reduce token consumption when AI coding agents explore large codebases. It maintains an incremental local index and provides content search, symbol lookup, call graph analysis, structural search, and Git history queries across 14 programming languages. Available as a CLI and MCP server, it integrates with popular AI coding assistants, delivering relevant code fragments without requiring agents to read entire files.
+**[simulacre7/aethrion](https://github.com/simulacre7/aethrion)** `MIT`  
+Aethrion is an Elixir-based runtime that separates narrative generation from deterministic simulation logic in AI-powered role-playing scenarios. It manages character relationships, memories, health points, dice rolls, and knowledge of events independently of the language model, maintaining consistent state across regenerated responses. The engine integrates with RisuAI and SillyTavern, supports local and cloud-based LLMs, and can serve as a simulation backend for games and character-driven applications.
 
-## Data & Storage
+**[mdgrey33/memnyx](https://github.com/mdgrey33/memnyx)** `Apache-2.0`  
+Memnyx extends Claude Code with persistent memory, structured session management, and continuous improvement mechanisms. It combines Markdown-based knowledge storage with optional semantic retrieval through Cognee or Wikibase. The framework preserves project context, architectural decisions, and lessons learned across sessions, while providing tools for managing skills, monitoring MCP connectivity, and maintaining workspace knowledge. Its modular architecture allows developers to customize and extend AI-assisted workflows.
 
-**[marcarl/sfs-md](https://github.com/marcarl/sfs-md)** `CC0-1.0`  
-sfs-md provides a machine-readable collection of Swedish legislation alongside Python scripts for retrieving and converting legal documents from official government data sources. It supports HTML and JSON conversion, structured YAML metadata, document organization by publication year, and incremental retrieval of updated legislation. The resulting Markdown files can be used for linguistic analysis, legal research, document indexing, and integration with knowledge management systems.
+## Software Development
+
+**[marco-souza/rest.nvim](https://github.com/marco-souza/rest.nvim)** `MIT`  
+rest.nvim is a Lua-based Neovim plugin designed to simplify API development and testing without leaving the editor. It offers an interactive interface for composing HTTP requests and inspecting responses, asynchronous execution, environment variable substitution, syntax highlighting, and automatic JSON formatting. Developers can execute requests directly through Neovim commands or store reusable request definitions in .rest files for integration into version-controlled development workflows.
+
+**[silviolleite/loafer-awsx](https://github.com/silviolleite/loafer-awsx)** `MIT`  
+loafer-awsx simplifies the development of event-driven Go applications using the AWS SDK v2. It provides configurable worker pools, type-safe message handlers, composable middleware, batch operations, and support for standard and FIFO queues. The library integrates AWS EventBridge Scheduler for delayed retries, Prometheus for metrics, and OpenTelemetry for distributed tracing. Structured logging, graceful shutdown, and configurable flow control help developers manage asynchronous workloads.
+
+## Science & Education
+
+**[lan496/hsnf](https://github.com/lan496/hsnf)** `MIT`  
+hsnf is a Python library focused on integer matrix decomposition and computational algebra. It computes Smith normal forms and both row-style and column-style Hermite normal forms, returning the corresponding unimodular transformation matrices. The library also provides methods for solving integer linear systems and integrates with NumPy, making it useful for research involving number theory, lattice mathematics, and other integer algebra problems.
 
 ---
 
