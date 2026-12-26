@@ -64,6 +64,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[cainky/midigen](https://github.com/cainky/midigen)** `AGPL-3.0` — A Python library for generating and manipulating MIDI compositions using music theory. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 - **[ernyoke/DelaunayImage](https://github.com/ernyoke/DelaunayImage)** `MIT` — A command-line tool for generating artistic bitmap and vector images using Delaunay triangulation. ([2026-12-21](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-21.md))
 - **[rajephon/YKSConverter](https://github.com/rajephon/YKSConverter)** `BSD-2-Clause` — A cross-platform converter for transforming Mabinogi Music Macro Language compositions into MIDI files. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
+- **[felipecalderon/video-cli](https://github.com/felipecalderon/video-cli)** `MIT` — Real-time terminal video playback with true-color rendering and synchronized audio. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
 
 ## Networking & Communication
 
@@ -79,6 +80,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[simulkade/PhreeqcMatlab](https://github.com/simulkade/PhreeqcMatlab)** `MIT` — A MATLAB toolkit for geochemical modeling and reactive transport simulations using PHREEQC. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 - **[mwt/inteq](https://github.com/mwt/inteq)** `MIT` — A Python library for numerically solving Volterra and Fredholm integral equations. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
 - **[lan496/hsnf](https://github.com/lan496/hsnf)** `MIT` — Python library for computing Hermite and Smith normal forms with transformation matrices. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
+- **[jdhoffa/vpp-sim](https://github.com/jdhoffa/vpp-sim)** `MIT` — A virtual power plant simulator for small commercial and industrial sites. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
 
 ## Security & Privacy
 
@@ -126,6 +128,10 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[xrddev/greekpp-compiler](https://github.com/xrddev/greekpp-compiler)** `MIT` — A hand-written compiler for a Greek-keyword programming language targeting RISC-V. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
 - **[marco-souza/rest.nvim](https://github.com/marco-souza/rest.nvim)** `MIT` — A Postman-inspired HTTP client for Neovim. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
 - **[silviolleite/loafer-awsx](https://github.com/silviolleite/loafer-awsx)** `MIT` — A Go library for type-safe AWS SQS and SNS message processing. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
+- **[aelmizeb/site-metrics-card](https://github.com/aelmizeb/site-metrics-card)** `MIT` — A tool for generating embeddable website performance metrics cards. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
+- **[imhonglu/new-wheels](https://github.com/imhonglu/new-wheels)** `MIT` — A collection of type-safe TypeScript libraries and development utilities. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
+- **[yeon-kyu/HoldableSwipeHandler](https://github.com/yeon-kyu/HoldableSwipeHandler)** `Apache-2.0` — An Android library for implementing partial-swipe gestures and customizable RecyclerView item actions. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
+
 
 ## Systems & Hardware
 

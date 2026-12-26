@@ -1,27 +1,27 @@
 # Open Source Daily
 
-Friday, December 25, 2026
-
-## AI & Machine Learning
-
-**[simulacre7/aethrion](https://github.com/simulacre7/aethrion)** `MIT`  
-Aethrion is an Elixir-based runtime that separates narrative generation from deterministic simulation logic in AI-powered role-playing scenarios. It manages character relationships, memories, health points, dice rolls, and knowledge of events independently of the language model, maintaining consistent state across regenerated responses. The engine integrates with RisuAI and SillyTavern, supports local and cloud-based LLMs, and can serve as a simulation backend for games and character-driven applications.
-
-**[mdgrey33/memnyx](https://github.com/mdgrey33/memnyx)** `Apache-2.0`  
-Memnyx extends Claude Code with persistent memory, structured session management, and continuous improvement mechanisms. It combines Markdown-based knowledge storage with optional semantic retrieval through Cognee or Wikibase. The framework preserves project context, architectural decisions, and lessons learned across sessions, while providing tools for managing skills, monitoring MCP connectivity, and maintaining workspace knowledge. Its modular architecture allows developers to customize and extend AI-assisted workflows.
+Saturday, December 26, 2026
 
 ## Software Development
 
-**[marco-souza/rest.nvim](https://github.com/marco-souza/rest.nvim)** `MIT`  
-rest.nvim is a Lua-based Neovim plugin designed to simplify API development and testing without leaving the editor. It offers an interactive interface for composing HTTP requests and inspecting responses, asynchronous execution, environment variable substitution, syntax highlighting, and automatic JSON formatting. Developers can execute requests directly through Neovim commands or store reusable request definitions in .rest files for integration into version-controlled development workflows.
+**[aelmizeb/site-metrics-card](https://github.com/aelmizeb/site-metrics-card)** `MIT`  
+Site Metrics Card is a TypeScript tool that uses Puppeteer and Lighthouse to evaluate public websites and generate SVG cards displaying performance, accessibility, SEO, and other quality metrics. The generated cards can be embedded in GitHub READMEs, documentation, or websites. Integration with GitHub Actions and GitLab CI enables automated, scheduled updates without requiring manual performance checks.
 
-**[silviolleite/loafer-awsx](https://github.com/silviolleite/loafer-awsx)** `MIT`  
-loafer-awsx simplifies the development of event-driven Go applications using the AWS SDK v2. It provides configurable worker pools, type-safe message handlers, composable middleware, batch operations, and support for standard and FIFO queues. The library integrates AWS EventBridge Scheduler for delayed retries, Prometheus for metrics, and OpenTelemetry for distributed tracing. Structured logging, graceful shutdown, and configurable flow control help developers manage asynchronous workloads.
+**[yeon-kyu/HoldableSwipeHandler](https://github.com/yeon-kyu/HoldableSwipeHandler)** `Apache-2.0`  
+HoldableSwipeHandler extends Android's RecyclerView with swipe gestures that reveal contextual action buttons without immediately dismissing list items. The library provides a builder-based configuration interface, customizable backgrounds and button icons, bidirectional swipe support, and configurable dismissal behavior. Developers can exclude specific view types from swipe interactions and implement custom action callbacks directly within existing Android applications.
+
+**[imhonglu/new-wheels](https://github.com/imhonglu/new-wheels)** `MIT`  
+new-wheels is a TypeScript monorepo containing independently distributed libraries for data validation, parsing, formatting, and type-safe programming. It includes JSON Schema validation with type inference, RFC-compliant string formatters, regular expression builders, composable type guards, and typed wrappers for JavaScript Object APIs. The repository also provides compiler utilities and shared build configurations, supporting modular and maintainable TypeScript development.
+
+## Media & Entertainment
+
+**[felipecalderon/video-cli](https://github.com/felipecalderon/video-cli)** `MIT`  
+VTerminal is a Go-based video rendering engine that plays video directly in the terminal with synchronized audio. It uses FFmpeg for video processing, ANSI true-color output, adaptive quantization, and perceptual dithering. An incremental rendering engine reduces terminal output by updating only changed regions between frames. The application supports local video files and configurable playback settings across Windows, macOS, and Linux.
 
 ## Science & Education
 
-**[lan496/hsnf](https://github.com/lan496/hsnf)** `MIT`  
-hsnf is a Python library focused on integer matrix decomposition and computational algebra. It computes Smith normal forms and both row-style and column-style Hermite normal forms, returning the corresponding unimodular transformation matrices. The library also provides methods for solving integer linear systems and integrates with NumPy, making it useful for research involving number theory, lattice mathematics, and other integer algebra problems.
+**[jdhoffa/vpp-sim](https://github.com/jdhoffa/vpp-sim)** `MIT`  
+vpp-sim is a Rust-based simulation engine for exploring how distributed energy resources interact within a local power network. It models solar power generation, battery operation, flexible electricity demand, and grid capacity constraints, allowing users to experiment with load-shifting and demand-response strategies. Configurable TOML scenarios, reproducible simulations, CSV telemetry, an HTTP API, and performance indicators facilitate the analysis of different site configurations. The project is currently under active development.
 
 ---
 
