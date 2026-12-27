@@ -16,6 +16,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[khaledsmq/greplm](https://github.com/khaledsmq/greplm)** `MIT` — Fast, offline code search and analysis for AI coding agents. ([2026-12-24](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-24.md))
 - **[mdgrey33/memnyx](https://github.com/mdgrey33/memnyx)** `Apache-2.0` — Persistent memory and session management framework for Claude Code. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
 - **[simulacre7/aethrion](https://github.com/simulacre7/aethrion)** `MIT` — A deterministic simulation engine for AI-powered role-playing and interactive storytelling. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
+- **[cahya-wirawan/rwkv-tokenizer](https://github.com/cahya-wirawan/rwkv-tokenizer)** `Apache-2.0` — A high-performance Rust tokenizer for RWKV language models. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
 
 ## Applications & Productivity
 
@@ -55,6 +56,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[agn-7/snmp-manager](https://github.com/agn-7/snmp-manager)** `MIT` — An asynchronous SNMP collector for gathering metrics from network devices and infrastructure. ([2026-12-19](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-19.md))
 - **[lmangani/aggressio](https://github.com/lmangani/aggressio)** `MIT` — An HTTP proxy for distributed querying and response aggregation across multiple JSON APIs. ([2026-12-20](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-20.md))
 - **[oalders/is](https://github.com/oalders/is)** `Apache-2.0` — A command-line utility for inspecting system environments and simplifying conditional shell scripting. ([2026-12-23](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-23.md))
+- **[nicolastakashi/prom-analytics-proxy](https://github.com/nicolastakashi/prom-analytics-proxy)** `Apache-2.0` — A lightweight observability proxy for analyzing PromQL query performance and metrics usage. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
 
 ## Media & Entertainment
 
@@ -89,6 +91,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[kidager/dmarcaid](https://github.com/kidager/dmarcaid)** `Unlicense` — A command-line tool for analyzing email authentication and transport security reports. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
 - **[eason-dev/csp-kit](https://github.com/eason-dev/csp-kit)** `MIT` — A TypeScript toolkit for generating Content Security Policies with predefined web service configurations. ([2026-12-17](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-17.md))
 - **[zbalkan/rulevis](https://github.com/zbalkan/rulevis)** `MIT` — An interactive visualization and dependency analysis tool for Wazuh security detection rules. ([2026-12-22](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-22.md))
+- **[fatihky/pundit-ts](https://github.com/fatihky/pundit-ts)** `MIT` — A type-safe TypeScript library for managing application authorization policies. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
 
 ## Software Development
 
@@ -131,7 +134,8 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[aelmizeb/site-metrics-card](https://github.com/aelmizeb/site-metrics-card)** `MIT` — A tool for generating embeddable website performance metrics cards. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
 - **[imhonglu/new-wheels](https://github.com/imhonglu/new-wheels)** `MIT` — A collection of type-safe TypeScript libraries and development utilities. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
 - **[yeon-kyu/HoldableSwipeHandler](https://github.com/yeon-kyu/HoldableSwipeHandler)** `Apache-2.0` — An Android library for implementing partial-swipe gestures and customizable RecyclerView item actions. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
-
+- **[mark-adams/pytest-test-groups](https://github.com/mark-adams/pytest-test-groups)** `MIT` — A pytest plugin for splitting test suites into configurable groups. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
+- **[saravanasai/goqueue](https://github.com/saravanasai/goqueue)** `MIT` — A flexible background job processing library for Go with interchangeable queue backends. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
 
 ## Systems & Hardware
 

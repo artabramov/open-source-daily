@@ -1,27 +1,29 @@
 # Open Source Daily
 
-Saturday, December 26, 2026
+Sunday, December 27, 2026
+
+## AI & Machine Learning
+
+**[cahya-wirawan/rwkv-tokenizer](https://github.com/cahya-wirawan/rwkv-tokenizer)** `Apache-2.0`  
+rwkv-tokenizer is a Rust implementation of the World Tokenizer used by RWKV v5 and newer language models. It provides text encoding and decoding, multithreaded batch tokenization, and bindings for Python, Node.js, and browser applications through WebAssembly. The project includes compatibility tests against the original tokenizer, performance benchmarks, and a utility for converting JSONL datasets into the binary format used for RWKV model training.
+
+## Security & Privacy
+
+**[fatihky/pundit-ts](https://github.com/fatihky/pundit-ts)** `MIT`  
+pundit-ts simplifies application authorization by encapsulating access control logic in reusable, strongly typed policies. Inspired by Ruby's Pundit library, it supports implementations of role-based, attribute-based, and discretionary access control models. Developers can define permissions for individual entities and actions, implement authorization-aware database filtering, and centralize permission checks without coupling their application to a specific ORM or database technology.
 
 ## Software Development
 
-**[aelmizeb/site-metrics-card](https://github.com/aelmizeb/site-metrics-card)** `MIT`  
-Site Metrics Card is a TypeScript tool that uses Puppeteer and Lighthouse to evaluate public websites and generate SVG cards displaying performance, accessibility, SEO, and other quality metrics. The generated cards can be embedded in GitHub READMEs, documentation, or websites. Integration with GitHub Actions and GitLab CI enables automated, scheduled updates without requiring manual performance checks.
+**[mark-adams/pytest-test-groups](https://github.com/mark-adams/pytest-test-groups)** `MIT`  
+pytest-test-groups simplifies the distribution of Python test suites across independent execution jobs. Developers can specify the number of groups and select which group to run, optionally randomizing test assignment with a reproducible seed or grouping tests by filename. The plugin is particularly useful in CI pipelines, where distributing large test suites across multiple workers can reduce overall testing time.
 
-**[yeon-kyu/HoldableSwipeHandler](https://github.com/yeon-kyu/HoldableSwipeHandler)** `Apache-2.0`  
-HoldableSwipeHandler extends Android's RecyclerView with swipe gestures that reveal contextual action buttons without immediately dismissing list items. The library provides a builder-based configuration interface, customizable backgrounds and button icons, bidirectional swipe support, and configurable dismissal behavior. Developers can exclude specific view types from swipe interactions and implement custom action callbacks directly within existing Android applications.
+**[saravanasai/goqueue](https://github.com/saravanasai/goqueue)** `MIT`  
+GoQueue provides a unified interface for asynchronous task execution in Go applications, supporting in-memory queues, Redis, PostgreSQL, MySQL, and Amazon SQS. The library includes configurable worker pools, delayed execution, automatic retries with exponential backoff, and dead-letter queues for failed jobs. An extensible middleware architecture and built-in metrics collection allow developers to customize processing behavior and integrate background workloads with existing monitoring systems.
 
-**[imhonglu/new-wheels](https://github.com/imhonglu/new-wheels)** `MIT`  
-new-wheels is a TypeScript monorepo containing independently distributed libraries for data validation, parsing, formatting, and type-safe programming. It includes JSON Schema validation with type inference, RFC-compliant string formatters, regular expression builders, composable type guards, and typed wrappers for JavaScript Object APIs. The repository also provides compiler utilities and shared build configurations, supporting modular and maintainable TypeScript development.
+## Infrastructure & DevOps
 
-## Media & Entertainment
-
-**[felipecalderon/video-cli](https://github.com/felipecalderon/video-cli)** `MIT`  
-VTerminal is a Go-based video rendering engine that plays video directly in the terminal with synchronized audio. It uses FFmpeg for video processing, ANSI true-color output, adaptive quantization, and perceptual dithering. An incremental rendering engine reduces terminal output by updating only changed regions between frames. The application supports local video files and configurable playback settings across Windows, macOS, and Linux.
-
-## Science & Education
-
-**[jdhoffa/vpp-sim](https://github.com/jdhoffa/vpp-sim)** `MIT`  
-vpp-sim is a Rust-based simulation engine for exploring how distributed energy resources interact within a local power network. It models solar power generation, battery operation, flexible electricity demand, and grid capacity constraints, allowing users to experiment with load-shifting and demand-response strategies. Configurable TOML scenarios, reproducible simulations, CSV telemetry, an HTTP API, and performance indicators facilitate the analysis of different site configurations. The project is currently under active development.
+**[nicolastakashi/prom-analytics-proxy](https://github.com/nicolastakashi/prom-analytics-proxy)** `Apache-2.0`  
+Prom Analytics Proxy sits between monitoring clients and Prometheus-compatible backends, collecting detailed information about query execution without modifying the underlying monitoring infrastructure. It tracks execution times, resource consumption, time series counts, and query patterns, storing historical analytics in PostgreSQL or SQLite. An integrated web dashboard helps infrastructure teams identify inefficient queries, analyze metrics usage, and optimize monitoring workloads. The proxy supports Prometheus, Thanos, and Cortex.
 
 ---
 
