@@ -17,6 +17,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[mdgrey33/memnyx](https://github.com/mdgrey33/memnyx)** `Apache-2.0` — Persistent memory and session management framework for Claude Code. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
 - **[simulacre7/aethrion](https://github.com/simulacre7/aethrion)** `MIT` — A deterministic simulation engine for AI-powered role-playing and interactive storytelling. ([2026-12-25](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-25.md))
 - **[cahya-wirawan/rwkv-tokenizer](https://github.com/cahya-wirawan/rwkv-tokenizer)** `Apache-2.0` — A high-performance Rust tokenizer for RWKV language models. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
+- **[heitorrapela/HalluciDet](https://github.com/heitorrapela/HalluciDet)** `MIT` — A deep learning framework for person detection in infrared images. ([2026-12-28](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-28.md))
 
 ## Applications & Productivity
 
@@ -75,6 +76,7 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[ali-heidari/Aixker-Agent](https://github.com/ali-heidari/Aixker-Agent)** `Apache-2.0` — A distributed Linux load balancer combining reinforcement learning with kernel-level packet routing. ([2026-12-12](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-12.md))
 - **[ctyar/pingct](https://github.com/ctyar/pingct)** `MIT` — A command-line utility for continuous network connectivity monitoring and automated connection troubleshooting. ([2026-12-14](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-14.md))
 - **[grobertson/Juiced](https://github.com/grobertson/Juiced)** `MIT` — A cross-platform terminal-based CyTube chat client inspired by classic IRC interfaces. ([2026-12-16](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-16.md))
+- **[racerxdl/segdsp](https://github.com/racerxdl/segdsp)** `Apache-2.0` — A Go-based software-defined radio demodulator with SIMD-accelerated signal processing. ([2026-12-28](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-28.md))
 
 ## Science & Education
 
@@ -136,6 +138,9 @@ A categorized index of all open-source projects featured in Open Source Daily. E
 - **[yeon-kyu/HoldableSwipeHandler](https://github.com/yeon-kyu/HoldableSwipeHandler)** `Apache-2.0` — An Android library for implementing partial-swipe gestures and customizable RecyclerView item actions. ([2026-12-26](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-26.md))
 - **[mark-adams/pytest-test-groups](https://github.com/mark-adams/pytest-test-groups)** `MIT` — A pytest plugin for splitting test suites into configurable groups. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
 - **[saravanasai/goqueue](https://github.com/saravanasai/goqueue)** `MIT` — A flexible background job processing library for Go with interchangeable queue backends. ([2026-12-27](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-27.md))
+- **[j03-dev/oxapy](https://github.com/j03-dev/oxapy)** `MIT` — A Rust-powered HTTP server library for building Python web applications. ([2026-12-28](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-28.md))
+- **[joeblackwaslike/quart-sqlalchemy](https://github.com/joeblackwaslike/quart-sqlalchemy)** `MIT` — Asynchronous SQLAlchemy integration for the Quart web framework. ([2026-12-28](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-28.md))
+- **[mhmtszr/pipeline](https://github.com/mhmtszr/pipeline)** `MIT` — A generic Go library for building composable execution pipelines. ([2026-12-28](https://github.com/artabramov/open-source-daily/blob/master/archive/2026/12/2026-12-28.md))
 
 ## Systems & Hardware
 

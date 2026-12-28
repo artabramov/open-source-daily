@@ -1,29 +1,27 @@
 # Open Source Daily
 
-Sunday, December 27, 2026
-
-## AI & Machine Learning
-
-**[cahya-wirawan/rwkv-tokenizer](https://github.com/cahya-wirawan/rwkv-tokenizer)** `Apache-2.0`  
-rwkv-tokenizer is a Rust implementation of the World Tokenizer used by RWKV v5 and newer language models. It provides text encoding and decoding, multithreaded batch tokenization, and bindings for Python, Node.js, and browser applications through WebAssembly. The project includes compatibility tests against the original tokenizer, performance benchmarks, and a utility for converting JSONL datasets into the binary format used for RWKV model training.
-
-## Security & Privacy
-
-**[fatihky/pundit-ts](https://github.com/fatihky/pundit-ts)** `MIT`  
-pundit-ts simplifies application authorization by encapsulating access control logic in reusable, strongly typed policies. Inspired by Ruby's Pundit library, it supports implementations of role-based, attribute-based, and discretionary access control models. Developers can define permissions for individual entities and actions, implement authorization-aware database filtering, and centralize permission checks without coupling their application to a specific ORM or database technology.
+Monday, December 28, 2026
 
 ## Software Development
 
-**[mark-adams/pytest-test-groups](https://github.com/mark-adams/pytest-test-groups)** `MIT`  
-pytest-test-groups simplifies the distribution of Python test suites across independent execution jobs. Developers can specify the number of groups and select which group to run, optionally randomizing test assignment with a reproducible seed or grouping tests by filename. The plugin is particularly useful in CI pipelines, where distributing large test suites across multiple workers can reduce overall testing time.
+**[j03-dev/oxapy](https://github.com/j03-dev/oxapy)** `MIT`  
+OxAPY combines a Rust-based HTTP server with a Python programming interface for building web applications and REST APIs. It supports synchronous and asynchronous request handlers, parameterized routing, configurable middleware chains, static file serving, query parameter parsing, and shared application state. Developers can organize endpoints into independent routers with separate middleware stacks and URL prefixes, simplifying application structure and API versioning.
 
-**[saravanasai/goqueue](https://github.com/saravanasai/goqueue)** `MIT`  
-GoQueue provides a unified interface for asynchronous task execution in Go applications, supporting in-memory queues, Redis, PostgreSQL, MySQL, and Amazon SQS. The library includes configurable worker pools, delayed execution, automatic retries with exponential backoff, and dead-letter queues for failed jobs. An extensible middleware architecture and built-in metrics collection allow developers to customize processing behavior and integrate background workloads with existing monitoring systems.
+**[mhmtszr/pipeline](https://github.com/mhmtszr/pipeline)** `MIT`  
+Pipeline simplifies the implementation of the Chain of Responsibility pattern in Go using generics. It provides a fluent builder API for combining sequential, concurrent, and conditional execution steps into reusable pipelines. Each step operates on a shared, type-safe context, with built-in error propagation. The library helps developers structure complex processing workflows, business logic, and middleware chains while reducing boilerplate.
 
-## Infrastructure & DevOps
+**[joeblackwaslike/quart-sqlalchemy](https://github.com/joeblackwaslike/quart-sqlalchemy)** `MIT`  
+Quart-SQLAlchemy simplifies database integration in Python applications using SQLAlchemy 2.x and the Quart web framework. It provides configurable database connections, explicit transaction handling, context-managed sessions, and automatic transaction retry mechanisms. Although it includes a dedicated Quart adapter, its core components remain framework-independent, making them suitable for other Python applications. The library emphasizes modern SQLAlchemy practices while reducing boilerplate and the complexity of session management.
 
-**[nicolastakashi/prom-analytics-proxy](https://github.com/nicolastakashi/prom-analytics-proxy)** `Apache-2.0`  
-Prom Analytics Proxy sits between monitoring clients and Prometheus-compatible backends, collecting detailed information about query execution without modifying the underlying monitoring infrastructure. It tracks execution times, resource consumption, time series counts, and query patterns, storing historical analytics in PostgreSQL or SQLite. An integrated web dashboard helps infrastructure teams identify inefficient queries, analyze metrics usage, and optimize monitoring workloads. The proxy supports Prometheus, Thanos, and Cortex.
+## Networking & Communication
+
+**[racerxdl/segdsp](https://github.com/racerxdl/segdsp)** `Apache-2.0`  
+SegDSP is a software-defined radio application written in Go that processes IQ data received from a radioserver instance. It supports wideband and narrowband FM demodulation, AM demodulation with automatic gain control, real-time spectrum visualization, and automatic audio recording. Its web interface displays an FFT waterfall and provides demodulated audio output. The project includes reusable DSP components, native SIMD optimizations, and multi-architecture Docker images.
+
+## AI & Machine Learning
+
+**[heitorrapela/HalluciDet](https://github.com/heitorrapela/HalluciDet)** `MIT`  
+HalluciDet improves person detection in thermal imagery by leveraging knowledge from pretrained RGB object detectors. Rather than reconstructing realistic visible-light images, it transforms infrared inputs to emphasize features relevant to object detection, eliminating the need for RGB images during inference. Built with PyTorch, the project includes training and evaluation scripts, pretrained model weights, and documented experimental results on the LLVIP dataset.
 
 ---
 
